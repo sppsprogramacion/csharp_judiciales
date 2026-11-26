@@ -105,6 +105,13 @@
             this.pictureFotoPD = new System.Windows.Forms.PictureBox();
             this.pictureFoto = new System.Windows.Forms.PictureBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.btnEditarProntuario = new System.Windows.Forms.Button();
+            this.label96 = new System.Windows.Forms.Label();
+            this.txtNumAlcaidia3 = new System.Windows.Forms.TextBox();
+            this.label95 = new System.Windows.Forms.Label();
+            this.txtNumAlcaidia2 = new System.Windows.Forms.TextBox();
+            this.label91 = new System.Windows.Forms.Label();
+            this.txtNumAlcaidia1 = new System.Windows.Forms.TextBox();
             this.btnEditarDatosPrincipales = new System.Windows.Forms.Button();
             this.btnGuardarEditarDatosPrincipales = new System.Windows.Forms.Button();
             this.btnCancelarEditarDatosPrincipales = new System.Windows.Forms.Button();
@@ -300,13 +307,6 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
-            this.label91 = new System.Windows.Forms.Label();
-            this.txtNumAlcaidia1 = new System.Windows.Forms.TextBox();
-            this.label95 = new System.Windows.Forms.Label();
-            this.txtNumAlcaidia2 = new System.Windows.Forms.TextBox();
-            this.label96 = new System.Windows.Forms.Label();
-            this.txtNumAlcaidia3 = new System.Windows.Forms.TextBox();
-            this.btnEditarProntuario = new System.Windows.Forms.Button();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -1251,6 +1251,82 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Interno";
             // 
+            // btnEditarProntuario
+            // 
+            this.btnEditarProntuario.BackColor = System.Drawing.Color.White;
+            this.btnEditarProntuario.FlatAppearance.BorderColor = System.Drawing.Color.DarkCyan;
+            this.btnEditarProntuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEditarProntuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEditarProntuario.ForeColor = System.Drawing.Color.DarkCyan;
+            this.btnEditarProntuario.Location = new System.Drawing.Point(440, 29);
+            this.btnEditarProntuario.Margin = new System.Windows.Forms.Padding(1);
+            this.btnEditarProntuario.Name = "btnEditarProntuario";
+            this.btnEditarProntuario.Size = new System.Drawing.Size(52, 30);
+            this.btnEditarProntuario.TabIndex = 236;
+            this.btnEditarProntuario.Text = "EDIT";
+            this.btnEditarProntuario.UseVisualStyleBackColor = false;
+            this.btnEditarProntuario.Click += new System.EventHandler(this.btnEditarProntuario_Click);
+            // 
+            // label96
+            // 
+            this.label96.AutoSize = true;
+            this.label96.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label96.Location = new System.Drawing.Point(346, 18);
+            this.label96.Name = "label96";
+            this.label96.Size = new System.Drawing.Size(82, 15);
+            this.label96.TabIndex = 235;
+            this.label96.Text = "N°ALCAIDIA 3";
+            // 
+            // txtNumAlcaidia3
+            // 
+            this.txtNumAlcaidia3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtNumAlcaidia3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNumAlcaidia3.Location = new System.Drawing.Point(349, 37);
+            this.txtNumAlcaidia3.Name = "txtNumAlcaidia3";
+            this.txtNumAlcaidia3.ReadOnly = true;
+            this.txtNumAlcaidia3.Size = new System.Drawing.Size(85, 21);
+            this.txtNumAlcaidia3.TabIndex = 234;
+            // 
+            // label95
+            // 
+            this.label95.AutoSize = true;
+            this.label95.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label95.Location = new System.Drawing.Point(255, 18);
+            this.label95.Name = "label95";
+            this.label95.Size = new System.Drawing.Size(82, 15);
+            this.label95.TabIndex = 233;
+            this.label95.Text = "N°ALCAIDIA 2";
+            // 
+            // txtNumAlcaidia2
+            // 
+            this.txtNumAlcaidia2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtNumAlcaidia2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNumAlcaidia2.Location = new System.Drawing.Point(258, 37);
+            this.txtNumAlcaidia2.Name = "txtNumAlcaidia2";
+            this.txtNumAlcaidia2.ReadOnly = true;
+            this.txtNumAlcaidia2.Size = new System.Drawing.Size(85, 21);
+            this.txtNumAlcaidia2.TabIndex = 232;
+            // 
+            // label91
+            // 
+            this.label91.AutoSize = true;
+            this.label91.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label91.Location = new System.Drawing.Point(164, 18);
+            this.label91.Name = "label91";
+            this.label91.Size = new System.Drawing.Size(82, 15);
+            this.label91.TabIndex = 231;
+            this.label91.Text = "N°ALCAIDIA 1";
+            // 
+            // txtNumAlcaidia1
+            // 
+            this.txtNumAlcaidia1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtNumAlcaidia1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtNumAlcaidia1.Location = new System.Drawing.Point(167, 37);
+            this.txtNumAlcaidia1.Name = "txtNumAlcaidia1";
+            this.txtNumAlcaidia1.ReadOnly = true;
+            this.txtNumAlcaidia1.Size = new System.Drawing.Size(85, 21);
+            this.txtNumAlcaidia1.TabIndex = 230;
+            // 
             // btnEditarDatosPrincipales
             // 
             this.btnEditarDatosPrincipales.BackColor = System.Drawing.Color.White;
@@ -1465,6 +1541,7 @@
             this.dtgAgotoCondena.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgAgotoCondena.Size = new System.Drawing.Size(1036, 89);
             this.dtgAgotoCondena.TabIndex = 2;
+            this.dtgAgotoCondena.KeyDown += new System.Windows.Forms.KeyEventHandler(this.dtgAgotoCondena_KeyDown);
             // 
             // btnNuevaCausa
             // 
@@ -1536,6 +1613,7 @@
             this.dtgvUnificaciones.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgvUnificaciones.Size = new System.Drawing.Size(1036, 115);
             this.dtgvUnificaciones.TabIndex = 2;
+            this.dtgvUnificaciones.KeyDown += new System.Windows.Forms.KeyEventHandler(this.dtgvUnificaciones_KeyDown);
             // 
             // groupBox2
             // 
@@ -3547,82 +3625,6 @@
             this.label57.Size = new System.Drawing.Size(107, 15);
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
-            // 
-            // label91
-            // 
-            this.label91.AutoSize = true;
-            this.label91.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label91.Location = new System.Drawing.Point(164, 18);
-            this.label91.Name = "label91";
-            this.label91.Size = new System.Drawing.Size(82, 15);
-            this.label91.TabIndex = 231;
-            this.label91.Text = "N°ALCAIDIA 1";
-            // 
-            // txtNumAlcaidia1
-            // 
-            this.txtNumAlcaidia1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtNumAlcaidia1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumAlcaidia1.Location = new System.Drawing.Point(167, 37);
-            this.txtNumAlcaidia1.Name = "txtNumAlcaidia1";
-            this.txtNumAlcaidia1.ReadOnly = true;
-            this.txtNumAlcaidia1.Size = new System.Drawing.Size(85, 21);
-            this.txtNumAlcaidia1.TabIndex = 230;
-            // 
-            // label95
-            // 
-            this.label95.AutoSize = true;
-            this.label95.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label95.Location = new System.Drawing.Point(255, 18);
-            this.label95.Name = "label95";
-            this.label95.Size = new System.Drawing.Size(82, 15);
-            this.label95.TabIndex = 233;
-            this.label95.Text = "N°ALCAIDIA 2";
-            // 
-            // txtNumAlcaidia2
-            // 
-            this.txtNumAlcaidia2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtNumAlcaidia2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumAlcaidia2.Location = new System.Drawing.Point(258, 37);
-            this.txtNumAlcaidia2.Name = "txtNumAlcaidia2";
-            this.txtNumAlcaidia2.ReadOnly = true;
-            this.txtNumAlcaidia2.Size = new System.Drawing.Size(85, 21);
-            this.txtNumAlcaidia2.TabIndex = 232;
-            // 
-            // label96
-            // 
-            this.label96.AutoSize = true;
-            this.label96.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label96.Location = new System.Drawing.Point(346, 18);
-            this.label96.Name = "label96";
-            this.label96.Size = new System.Drawing.Size(82, 15);
-            this.label96.TabIndex = 235;
-            this.label96.Text = "N°ALCAIDIA 3";
-            // 
-            // txtNumAlcaidia3
-            // 
-            this.txtNumAlcaidia3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtNumAlcaidia3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumAlcaidia3.Location = new System.Drawing.Point(349, 37);
-            this.txtNumAlcaidia3.Name = "txtNumAlcaidia3";
-            this.txtNumAlcaidia3.ReadOnly = true;
-            this.txtNumAlcaidia3.Size = new System.Drawing.Size(85, 21);
-            this.txtNumAlcaidia3.TabIndex = 234;
-            // 
-            // btnEditarProntuario
-            // 
-            this.btnEditarProntuario.BackColor = System.Drawing.Color.White;
-            this.btnEditarProntuario.FlatAppearance.BorderColor = System.Drawing.Color.DarkCyan;
-            this.btnEditarProntuario.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEditarProntuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEditarProntuario.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnEditarProntuario.Location = new System.Drawing.Point(440, 29);
-            this.btnEditarProntuario.Margin = new System.Windows.Forms.Padding(1);
-            this.btnEditarProntuario.Name = "btnEditarProntuario";
-            this.btnEditarProntuario.Size = new System.Drawing.Size(52, 30);
-            this.btnEditarProntuario.TabIndex = 236;
-            this.btnEditarProntuario.Text = "EDIT";
-            this.btnEditarProntuario.UseVisualStyleBackColor = false;
-            this.btnEditarProntuario.Click += new System.EventHandler(this.btnEditarProntuario_Click);
             // 
             // FormInternoAdministrar
             // 

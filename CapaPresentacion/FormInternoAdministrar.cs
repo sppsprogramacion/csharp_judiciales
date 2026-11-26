@@ -1188,6 +1188,86 @@ namespace CapaPresentacion
         }
 
 
+        private void dtgvUnificaciones_KeyDown(object sender, KeyEventArgs e)
+        {
+            int idCausa = 0;
+            //AL PRESIONAR ENTER MOSTRAR EL TRAMITE
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                idCausa = Convert.ToInt32(dtgvUnificaciones.CurrentRow.Cells["Id"].Value.ToString());
+
+                if (dtgvUnificaciones.SelectedRows.Count > 0)
+                {
+                    if (idCausa > 0)
+                    {
+                        using (FormCausaAdministrar formCausaAdministrar = new FormCausaAdministrar(Convert.ToInt32(idCausa)))
+                        {
+
+                            // Aquí se abre el FormularioB
+                            if (formCausaAdministrar.ShowDialog() == DialogResult.OK)
+                            {
+                                // Recién después de cerrar FormularioB, puedo leer el dato
+                                bool isCausaCreado = formCausaAdministrar.isModificadoCausaGlobal;
+                                if (isCausaCreado)
+                                {
+                                    tabInterno.Enabled = false;
+                                    this.CargarDataGridCausas();
+                                    tabInterno.Enabled = true;
+                                }
+                            }
+                        }
+                    }
+                    else
+                    {
+                        MessageBox.Show("Debe seleccionar una causa.");
+                    }
+                }
+            }
+        }
+
+        private void dtgAgotoCondena_KeyDown(object sender, KeyEventArgs e)
+        {
+            int idCausa = 0;
+            //AL PRESIONAR ENTER MOSTRAR EL TRAMITE
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                idCausa = Convert.ToInt32(dtgAgotoCondena.CurrentRow.Cells["Id"].Value.ToString());
+
+                if (dtgAgotoCondena.SelectedRows.Count > 0)
+                {
+                    if (idCausa > 0)
+                    {
+                        using (FormCausaAdministrar formCausaAdministrar = new FormCausaAdministrar(Convert.ToInt32(idCausa)))
+                        {
+
+                            // Aquí se abre el FormularioB
+                            if (formCausaAdministrar.ShowDialog() == DialogResult.OK)
+                            {
+                                // Recién después de cerrar FormularioB, puedo leer el dato
+                                bool isCausaCreado = formCausaAdministrar.isModificadoCausaGlobal;
+                                if (isCausaCreado)
+                                {
+                                    tabInterno.Enabled = false;
+                                    this.CargarDataGridCausas();
+                                    tabInterno.Enabled = true;
+                                }
+                            }
+                        }
+                    }
+                    else
+                    {
+                        MessageBox.Show("Debe seleccionar una causa.");
+                    }
+                }
+            }
+        }
+
+
+
         //METODO PARA OBTENER LA LISTA DE CAUSAS Y CARGARLO EN UN DATA GRID 
         async private void CargarDataGridCausas()
         {
@@ -1248,7 +1328,8 @@ namespace CapaPresentacion
             }
                         
 
-        } //FIN METODO PARA OBTENER LA LISTA DE CAUSAS EN UN DATA GRID ...........
+        } 
+        //FIN METODO PARA OBTENER LA LISTA DE CAUSAS EN UN DATA GRID ...........
 
 
         #endregion CAUSAS
@@ -2432,8 +2513,6 @@ namespace CapaPresentacion
                 MessageBox.Show(errorResponse, "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-
-        
         #endregion DOMICILIOS
         //FIN REGION DOMICILIOS.......................................................
         //........................................................................

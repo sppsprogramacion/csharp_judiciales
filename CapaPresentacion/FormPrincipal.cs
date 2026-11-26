@@ -18,7 +18,7 @@ namespace CapaPresentacion
         {
             InitializeComponent();
 
-            bool esAdmin = CurrentUser.Instance.roles != null && CurrentUser.Instance.roles.Contains("restriccionAdmin");
+            bool esAdmin = CurrentUser.Instance.roles != null && CurrentUser.Instance.roles.Contains("judicialAdmin");
 
             if (esAdmin)
             {
