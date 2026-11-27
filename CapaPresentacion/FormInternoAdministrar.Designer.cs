@@ -307,6 +307,8 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
+            this.dtpFechaConductaConcepto = new System.Windows.Forms.DateTimePicker();
+            this.label97 = new System.Windows.Forms.Label();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -2086,6 +2088,8 @@
             // 
             // gboxCondutaConcepto
             // 
+            this.gboxCondutaConcepto.Controls.Add(this.dtpFechaConductaConcepto);
+            this.gboxCondutaConcepto.Controls.Add(this.label97);
             this.gboxCondutaConcepto.Controls.Add(this.label82);
             this.gboxCondutaConcepto.Controls.Add(this.cmbTrimestre);
             this.gboxCondutaConcepto.Controls.Add(this.label80);
@@ -3626,6 +3630,26 @@
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
             // 
+            // dtpFechaConductaConcepto
+            // 
+            this.dtpFechaConductaConcepto.Enabled = false;
+            this.dtpFechaConductaConcepto.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpFechaConductaConcepto.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpFechaConductaConcepto.Location = new System.Drawing.Point(12, 89);
+            this.dtpFechaConductaConcepto.Name = "dtpFechaConductaConcepto";
+            this.dtpFechaConductaConcepto.Size = new System.Drawing.Size(192, 22);
+            this.dtpFechaConductaConcepto.TabIndex = 284;
+            // 
+            // label97
+            // 
+            this.label97.AutoSize = true;
+            this.label97.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label97.Location = new System.Drawing.Point(8, 72);
+            this.label97.Name = "label97";
+            this.label97.Size = new System.Drawing.Size(184, 15);
+            this.label97.TabIndex = 285;
+            this.label97.Text = "FECHA CONDUCTA CONCEPTO";
+            // 
             // FormInternoAdministrar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -3974,5 +3998,7 @@
         private System.Windows.Forms.Label label91;
         private System.Windows.Forms.TextBox txtNumAlcaidia1;
         private System.Windows.Forms.Button btnEditarProntuario;
+        private System.Windows.Forms.DateTimePicker dtpFechaConductaConcepto;
+        private System.Windows.Forms.Label label97;
     }
 }

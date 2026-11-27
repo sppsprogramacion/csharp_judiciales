@@ -1651,7 +1651,7 @@ namespace CapaPresentacion
                 trimestre_id = Convert.ToInt32(cmbTrimestre.SelectedValue.ToString()),
                 conducta_id = Convert.ToInt32(cmbConducta.SelectedValue.ToString()),
                 concepto_id = Convert.ToInt32(cmbConcepto.SelectedValue.ToString()),
-
+                fecha = dtpFechaCambioAlojamiento.Value,
             };
 
             string dataConductaConceptoEnviar = JsonConvert.SerializeObject(data);
