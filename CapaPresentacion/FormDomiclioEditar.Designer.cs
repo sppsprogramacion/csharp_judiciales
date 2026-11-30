@@ -54,6 +54,7 @@
             this.label10 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
             this.label11 = new System.Windows.Forms.Label();
+            this.chkVigente = new System.Windows.Forms.CheckBox();
             this.gboxDomicilio.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -79,6 +80,7 @@
             // 
             // gboxDomicilio
             // 
+            this.gboxDomicilio.Controls.Add(this.chkVigente);
             this.gboxDomicilio.Controls.Add(this.btnGuardar);
             this.gboxDomicilio.Controls.Add(this.btnCancelar);
             this.gboxDomicilio.Controls.Add(this.cmbZonaResidencia);
@@ -104,7 +106,7 @@
             this.gboxDomicilio.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gboxDomicilio.Location = new System.Drawing.Point(7, 47);
             this.gboxDomicilio.Name = "gboxDomicilio";
-            this.gboxDomicilio.Size = new System.Drawing.Size(594, 297);
+            this.gboxDomicilio.Size = new System.Drawing.Size(594, 344);
             this.gboxDomicilio.TabIndex = 58;
             this.gboxDomicilio.TabStop = false;
             this.gboxDomicilio.Text = "Domicilio";
@@ -116,7 +118,7 @@
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardar.ForeColor = System.Drawing.Color.Green;
-            this.btnGuardar.Location = new System.Drawing.Point(368, 245);
+            this.btnGuardar.Location = new System.Drawing.Point(368, 294);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(98, 30);
             this.btnGuardar.TabIndex = 298;
@@ -131,7 +133,7 @@
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelar.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnCancelar.Location = new System.Drawing.Point(472, 245);
+            this.btnCancelar.Location = new System.Drawing.Point(472, 294);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(98, 30);
             this.btnCancelar.TabIndex = 299;
@@ -320,12 +322,22 @@
             this.label11.TabIndex = 30;
             this.label11.Text = "DEPARTAMENTO:";
             // 
+            // chkVigente
+            // 
+            this.chkVigente.AutoSize = true;
+            this.chkVigente.Location = new System.Drawing.Point(13, 248);
+            this.chkVigente.Name = "chkVigente";
+            this.chkVigente.Size = new System.Drawing.Size(77, 19);
+            this.chkVigente.TabIndex = 300;
+            this.chkVigente.Text = "VIGENTE";
+            this.chkVigente.UseVisualStyleBackColor = true;
+            // 
             // FormDomiclioEditar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(609, 350);
+            this.ClientSize = new System.Drawing.Size(609, 429);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.txtIdDomicilio);
             this.Controls.Add(this.gboxDomicilio);
@@ -368,5 +380,6 @@
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label12;
         private System.Windows.Forms.Label label11;
+        private System.Windows.Forms.CheckBox chkVigente;
     }
 }

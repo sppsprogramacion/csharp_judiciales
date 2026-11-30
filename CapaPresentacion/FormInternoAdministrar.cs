@@ -2398,6 +2398,10 @@ namespace CapaPresentacion
         //METODO PARA OBTENER LA LISTA DE DOMICILIOS Y CARGARLO EN UN DATA GRID 
         async private void CargarDataGridDomicilios()
         {
+            //INICIALIZAR CONTROLES
+            this.LimpiarControlesDomicilio();
+
+
             NDomicilioInterno nDomicilioInterno = new NDomicilioInterno();
 
             if (txtIdInterno.Text == null || txtIdInterno.Text == "")

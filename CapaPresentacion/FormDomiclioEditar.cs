@@ -138,6 +138,7 @@ namespace CapaPresentacion
                 txtNumDomicilio = txtNumDomicilio.Text,
                 cmbZonaResidencia = cmbZonaResidencia.SelectedValue?.ToString() ?? string.Empty,
                 txtTelefono = txtTelefono.Text
+
             };
 
             var validator = new DomicilioInternoEditarValidacion();
@@ -168,6 +169,7 @@ namespace CapaPresentacion
                 numero_dom = Convert.ToInt32(txtNumDomicilio.Text),
                 zona_residencia_id = cmbZonaResidencia.SelectedValue.ToString(),
                 telefono = txtTelefono.Text,
+                vigente = chkVigente.Checked
             };
 
             string dataDomicilioenviar = JsonConvert.SerializeObject(data);
@@ -260,6 +262,7 @@ namespace CapaPresentacion
             txtNumDomicilio.Text = this.dDomicilioInternoGlobal.numero_dom.ToString();
             cmbZonaResidencia.Text = this.dDomicilioInternoGlobal.zona_residencia.zona_residencia;
             txtTelefono.Text = this.dDomicilioInternoGlobal.telefono;
+            chkVigente.Checked = this.dDomicilioInternoGlobal.vigente;
 
         }//FIN CARGAR DATOS DE DOMICILIO ......................................
 
