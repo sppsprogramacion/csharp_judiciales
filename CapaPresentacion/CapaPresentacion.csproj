@@ -115,6 +115,12 @@
     <Compile Include="FormCausaNueva.Designer.cs">
       <DependentUpon>FormCausaNueva.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormConsultas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConsultas.Designer.cs">
+      <DependentUpon>FormConsultas.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormCuentaUsuario.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -242,6 +248,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormCausaNueva.resx">
       <DependentUpon>FormCausaNueva.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConsultas.resx">
+      <DependentUpon>FormConsultas.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormCuentaUsuario.resx">
       <DependentUpon>FormCuentaUsuario.cs</DependentUpon>

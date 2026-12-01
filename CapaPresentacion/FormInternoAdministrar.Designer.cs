@@ -178,6 +178,8 @@
             this.btnNuevoHistorial = new System.Windows.Forms.Button();
             this.tabProgresividad = new System.Windows.Forms.TabPage();
             this.gboxCondutaConcepto = new System.Windows.Forms.GroupBox();
+            this.dtpFechaConductaConcepto = new System.Windows.Forms.DateTimePicker();
+            this.label97 = new System.Windows.Forms.Label();
             this.label82 = new System.Windows.Forms.Label();
             this.cmbTrimestre = new System.Windows.Forms.ComboBox();
             this.label80 = new System.Windows.Forms.Label();
@@ -307,8 +309,6 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
-            this.dtpFechaConductaConcepto = new System.Windows.Forms.DateTimePicker();
-            this.label97 = new System.Windows.Forms.Label();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -2106,6 +2106,26 @@
             this.gboxCondutaConcepto.TabStop = false;
             this.gboxCondutaConcepto.Text = "Conducta / Concepto";
             // 
+            // dtpFechaConductaConcepto
+            // 
+            this.dtpFechaConductaConcepto.Enabled = false;
+            this.dtpFechaConductaConcepto.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpFechaConductaConcepto.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpFechaConductaConcepto.Location = new System.Drawing.Point(12, 89);
+            this.dtpFechaConductaConcepto.Name = "dtpFechaConductaConcepto";
+            this.dtpFechaConductaConcepto.Size = new System.Drawing.Size(192, 22);
+            this.dtpFechaConductaConcepto.TabIndex = 284;
+            // 
+            // label97
+            // 
+            this.label97.AutoSize = true;
+            this.label97.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label97.Location = new System.Drawing.Point(8, 72);
+            this.label97.Name = "label97";
+            this.label97.Size = new System.Drawing.Size(184, 15);
+            this.label97.TabIndex = 285;
+            this.label97.Text = "FECHA CONDUCTA CONCEPTO";
+            // 
             // label82
             // 
             this.label82.AutoSize = true;
@@ -3629,26 +3649,6 @@
             this.label57.Size = new System.Drawing.Size(107, 15);
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
-            // 
-            // dtpFechaConductaConcepto
-            // 
-            this.dtpFechaConductaConcepto.Enabled = false;
-            this.dtpFechaConductaConcepto.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFechaConductaConcepto.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFechaConductaConcepto.Location = new System.Drawing.Point(12, 89);
-            this.dtpFechaConductaConcepto.Name = "dtpFechaConductaConcepto";
-            this.dtpFechaConductaConcepto.Size = new System.Drawing.Size(192, 22);
-            this.dtpFechaConductaConcepto.TabIndex = 284;
-            // 
-            // label97
-            // 
-            this.label97.AutoSize = true;
-            this.label97.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label97.Location = new System.Drawing.Point(8, 72);
-            this.label97.Name = "label97";
-            this.label97.Size = new System.Drawing.Size(184, 15);
-            this.label97.TabIndex = 285;
-            this.label97.Text = "FECHA CONDUCTA CONCEPTO";
             // 
             // FormInternoAdministrar
             // 

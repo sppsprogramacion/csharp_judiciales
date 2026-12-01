@@ -704,7 +704,7 @@ namespace CapaPresentacion
             NProvincia nProvincia = new NProvincia();
             cmbProvinciaNacimiento.ValueMember = "id_provincia";
             cmbProvinciaNacimiento.DisplayMember = "provincia";
-            MessageBox.Show("en nacionalidad2");
+            
             string id_paiss = this.dInternoGlobal.nacionalidad_id;
             (List<DProvincia> listaProvincia, string errorResponseProvincia) = await nProvincia.RetornarListaProvinciasXPais(id_paiss);
             cmbProvinciaNacimiento.DataSource = listaProvincia;
@@ -714,7 +714,7 @@ namespace CapaPresentacion
             NDepartamento nDepartamento = new NDepartamento();
             cmbDepartamentoNacimiento.ValueMember = "id_departamento";
             cmbDepartamentoNacimiento.DisplayMember = "departamento";
-            MessageBox.Show("en provincia2");
+            
             string provincia_identificador = this.dInternoGlobal.provincia_nacimiento_id;
             (List<DDepartamento> listaDepartamento, string errorResponseDepartamento) = await nDepartamento.RetornarListaDepartamentoXProvincia(provincia_identificador);
             cmbDepartamentoNacimiento.DataSource = listaDepartamento;
@@ -728,7 +728,7 @@ namespace CapaPresentacion
             NDepartamento nDepartamento = new NDepartamento();
             cmbDepartamentoNacimiento.ValueMember = "id_departamento";
             cmbDepartamentoNacimiento.DisplayMember = "departamento";
-            MessageBox.Show("en provincia2");
+            
             string provincia_identificador = idProvincia;
             (List<DDepartamento> listaDepartamento, string errorResponseDepartamento) = await nDepartamento.RetornarListaDepartamentoXProvincia(provincia_identificador);
             cmbDepartamentoNacimiento.DataSource = listaDepartamento;
@@ -1651,7 +1651,7 @@ namespace CapaPresentacion
                 trimestre_id = Convert.ToInt32(cmbTrimestre.SelectedValue.ToString()),
                 conducta_id = Convert.ToInt32(cmbConducta.SelectedValue.ToString()),
                 concepto_id = Convert.ToInt32(cmbConcepto.SelectedValue.ToString()),
-                fecha = dtpFechaCambioAlojamiento.Value,
+                fecha = dtpFechaConductaConcepto.Value,
             };
 
             string dataConductaConceptoEnviar = JsonConvert.SerializeObject(data);
@@ -1861,6 +1861,7 @@ namespace CapaPresentacion
             cmbTrimestre.Enabled = valor;
             cmbConducta.Enabled = valor;
             cmbConcepto.Enabled = valor;  
+            dtpFechaConductaConcepto.Enabled = valor;
 
             btnEditarConductaConcepto.Enabled = !valor;
             btnGuardarConductaConepto.Enabled = valor;

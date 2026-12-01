@@ -78,6 +78,7 @@ namespace CapaPresentacion
                 MessageBox.Show("Debe ingresar al menos 2 caracteres en el cuadro de busqueda", "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+
             NInterno nInterno = new NInterno();
             List<DInterno> listaInternos = new List<DInterno>();
 

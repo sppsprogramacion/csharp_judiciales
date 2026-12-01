@@ -36,6 +36,7 @@
             this.picUsuario = new System.Windows.Forms.PictureBox();
             this.btnTraslados = new System.Windows.Forms.Button();
             this.btnAdministrarUsuarios = new System.Windows.Forms.Button();
+            this.btnConsultas = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.picUsuario)).BeginInit();
             this.SuspendLayout();
             // 
@@ -135,12 +136,28 @@
             this.btnAdministrarUsuarios.Visible = false;
             this.btnAdministrarUsuarios.Click += new System.EventHandler(this.btnAdministrarUsuarios_Click);
             // 
+            // btnConsultas
+            // 
+            this.btnConsultas.BackColor = System.Drawing.Color.DarkCyan;
+            this.btnConsultas.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnConsultas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnConsultas.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnConsultas.ForeColor = System.Drawing.Color.White;
+            this.btnConsultas.Location = new System.Drawing.Point(270, 47);
+            this.btnConsultas.Name = "btnConsultas";
+            this.btnConsultas.Size = new System.Drawing.Size(120, 70);
+            this.btnConsultas.TabIndex = 84;
+            this.btnConsultas.Text = "Consultas";
+            this.btnConsultas.UseVisualStyleBackColor = false;
+            this.btnConsultas.Click += new System.EventHandler(this.btnConsultas_Click);
+            // 
             // FormPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(813, 495);
+            this.Controls.Add(this.btnConsultas);
             this.Controls.Add(this.btnAdministrarUsuarios);
             this.Controls.Add(this.btnTraslados);
             this.Controls.Add(this.lblUsuario);
@@ -167,6 +184,7 @@
         private System.Windows.Forms.PictureBox picUsuario;
         private System.Windows.Forms.Button btnTraslados;
         private System.Windows.Forms.Button btnAdministrarUsuarios;
+        private System.Windows.Forms.Button btnConsultas;
     }
 }
 

@@ -29,7 +29,16 @@ namespace CapaPresentacion
                 btnAdministrarUsuarios.Visible = false;
             }
         }
-              
+
+        private void FormPrincipal_Load(object sender, EventArgs e)
+        {
+            FormularioAyudas.AjustarFormulario(this);
+
+            this.ControlBox = false;
+
+            lblEncabezado.Text = lblEncabezado.Text + " - " + CurrentUser.Instance.organismo.organismo;
+            lblUsuario.Text = CurrentUser.Instance.nombre.ToUpper() + " " + CurrentUser.Instance.apellido.ToUpper();
+        }
 
         private void btnCerrarSistema_Click(object sender, EventArgs e)
         {
@@ -43,14 +52,7 @@ namespace CapaPresentacion
             formInternos.ShowDialog();
         }
 
-        private void FormPrincipal_Load(object sender, EventArgs e)
-        {
-            FormularioAyudas.AjustarFormulario(this);
-            this.ControlBox = false;
-
-            lblEncabezado.Text = lblEncabezado.Text + " - " + CurrentUser.Instance.organismo.organismo;
-            lblUsuario.Text = CurrentUser.Instance.nombre.ToUpper() + " " + CurrentUser.Instance.apellido.ToUpper();
-        }
+        
 
         private void btnTraslados_Click(object sender, EventArgs e)
         {
@@ -71,6 +73,12 @@ namespace CapaPresentacion
             FormCuentaUsuario formCuentaUsuario = new FormCuentaUsuario();
 
             formCuentaUsuario.ShowDialog();
+        }
+
+        private void btnConsultas_Click(object sender, EventArgs e)
+        {
+            FormConsultas formConsultas = new FormConsultas();
+            formConsultas.ShowDialog();
         }
     }
 }

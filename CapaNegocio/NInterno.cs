@@ -22,6 +22,17 @@ namespace CapaNegocio
         }
         //FIN CREAR INTERNO......................................................
 
+        //RETORNAR LISTA X UNIDAD
+        public async Task<(List<DInterno>, string error)> ListaInternoSTodosXUnidad()
+        {
+            IInternosDao internoDao = new InternoDaoImplement();
+
+            (List<DInterno> listaInternos, string error) = await internoDao.ListaInternosTodos();
+
+            return (listaInternos, error);
+        }
+        //FIN RETORNAR LISTA X UNIDAD..................................
+
 
         //RETORNAR X APELLIDO
         public async Task<(List<DInterno>, string error)> ListaInternosXApellido(string apellido)

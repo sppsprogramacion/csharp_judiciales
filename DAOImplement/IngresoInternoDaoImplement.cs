@@ -419,7 +419,7 @@ namespace DAOImplement
                 {
                     string errorMessage = await httpResponse.Content.ReadAsStringAsync();
                     var mensaje = JObject.Parse(errorMessage)["message"]?.ToString();
-                    return (false, $"Error al dar ingreso: {mensaje}");
+                    return (false, $"Error al establecer conducta/concepto: {mensaje}");
                 }
             }
             catch (HttpRequestException httpRequestException)
