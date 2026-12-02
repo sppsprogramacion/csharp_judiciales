@@ -45,6 +45,7 @@ namespace CapaDatos
         public DTipoDefensor tipo_defensor { get; set; }
         public string abogado { get; set; }
         public bool vigente { get; set; }
+        public bool es_principal { get; set; }
         public DateTime fecha_carga { get; set; }
         public bool eliminado { get; set; }
         public int organismo_carga_id { get; set; }

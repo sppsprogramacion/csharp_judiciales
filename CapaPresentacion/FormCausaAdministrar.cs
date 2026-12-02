@@ -127,7 +127,8 @@ namespace CapaPresentacion
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
                 fecha_ultima_detencion = dtpFechaUltimaDetencion.Value,
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
-                abogado = txtAbogado.Text
+                abogado = txtAbogado.Text,
+                es_principal = chkEsCausaPrincipal.Checked
             };
 
             string dataCausaEnviar = JsonConvert.SerializeObject(data);
@@ -431,6 +432,7 @@ namespace CapaPresentacion
             cmbTipoDefensor.Text = this.dCausaGlobal.tipo_defensor.tipo_defensor;
             dtpFechaUltimaDetencion.Text = this.dCausaGlobal.fecha_ultima_detencion.ToShortDateString();
             txtAbogado.Text = this.dCausaGlobal.abogado;
+            chkEsCausaPrincipal.Checked = this.dCausaGlobal.es_principal;
 
             //datos de condena
             chckTieneComputo.Checked = this.dCausaGlobal.tiene_computo;
@@ -517,6 +519,7 @@ namespace CapaPresentacion
             dtpFechaUltimaDetencion.Enabled = valor;
             cmbTipoDefensor.Enabled = valor;
             txtAbogado.Enabled = valor;
+            chkEsCausaPrincipal.Enabled = valor;
 
             btnEditar.Enabled = !valor;
             btnGuardar.Enabled = valor;

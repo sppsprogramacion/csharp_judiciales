@@ -149,7 +149,8 @@ namespace CapaPresentacion
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
                 fecha_ultima_detencion = dtpFechaUltimaDetencion.Value,
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
-                abogado = txtAbogado.Text
+                abogado = txtAbogado.Text,
+                es_principal = chkEsCausaPrincipal.Checked
             };
 
             string dataCausa = JsonConvert.SerializeObject(data);

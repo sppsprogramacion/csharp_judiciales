@@ -30,6 +30,12 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormCausaAdministrar));
             this.gboxDadosCondena = new System.Windows.Forms.GroupBox();
+            this.label9 = new System.Windows.Forms.Label();
+            this.txtDetAnteriorMeses = new System.Windows.Forms.TextBox();
+            this.label10 = new System.Windows.Forms.Label();
+            this.txtDetAnteriorDias = new System.Windows.Forms.TextBox();
+            this.label11 = new System.Windows.Forms.Label();
+            this.txtDetAnteriorAnios = new System.Windows.Forms.TextBox();
             this.chkAgotoCondena = new System.Windows.Forms.CheckBox();
             this.chkUnificado = new System.Windows.Forms.CheckBox();
             this.dtpFechaUltimaDetCondena = new System.Windows.Forms.DateTimePicker();
@@ -93,12 +99,7 @@
             this.btnGuardarQuitarCondena = new System.Windows.Forms.Button();
             this.btnCancelarQuitarCondena = new System.Windows.Forms.Button();
             this.btnCerrar = new System.Windows.Forms.Button();
-            this.label9 = new System.Windows.Forms.Label();
-            this.txtDetAnteriorMeses = new System.Windows.Forms.TextBox();
-            this.label10 = new System.Windows.Forms.Label();
-            this.txtDetAnteriorDias = new System.Windows.Forms.TextBox();
-            this.label11 = new System.Windows.Forms.Label();
-            this.txtDetAnteriorAnios = new System.Windows.Forms.TextBox();
+            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.gboxDadosCondena.SuspendLayout();
             this.gboxDatosGenerales.SuspendLayout();
             this.gboxQuitarCondena.SuspendLayout();
@@ -139,6 +140,66 @@
             this.gboxDadosCondena.TabIndex = 5;
             this.gboxDadosCondena.TabStop = false;
             this.gboxDadosCondena.Text = "Datos de condena";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(127, 65);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(94, 13);
+            this.label9.TabIndex = 315;
+            this.label9.Text = "DET ANT MESES";
+            // 
+            // txtDetAnteriorMeses
+            // 
+            this.txtDetAnteriorMeses.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDetAnteriorMeses.Enabled = false;
+            this.txtDetAnteriorMeses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDetAnteriorMeses.Location = new System.Drawing.Point(130, 80);
+            this.txtDetAnteriorMeses.Name = "txtDetAnteriorMeses";
+            this.txtDetAnteriorMeses.Size = new System.Drawing.Size(100, 21);
+            this.txtDetAnteriorMeses.TabIndex = 5;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.Location = new System.Drawing.Point(245, 65);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(82, 13);
+            this.label10.TabIndex = 314;
+            this.label10.Text = "DET ANT DIAS";
+            // 
+            // txtDetAnteriorDias
+            // 
+            this.txtDetAnteriorDias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDetAnteriorDias.Enabled = false;
+            this.txtDetAnteriorDias.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDetAnteriorDias.Location = new System.Drawing.Point(248, 80);
+            this.txtDetAnteriorDias.Name = "txtDetAnteriorDias";
+            this.txtDetAnteriorDias.Size = new System.Drawing.Size(100, 21);
+            this.txtDetAnteriorDias.TabIndex = 6;
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.Location = new System.Drawing.Point(8, 65);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(87, 13);
+            this.label11.TabIndex = 313;
+            this.label11.Text = "DET ANT AÑOS";
+            // 
+            // txtDetAnteriorAnios
+            // 
+            this.txtDetAnteriorAnios.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDetAnteriorAnios.Enabled = false;
+            this.txtDetAnteriorAnios.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDetAnteriorAnios.Location = new System.Drawing.Point(11, 80);
+            this.txtDetAnteriorAnios.Name = "txtDetAnteriorAnios";
+            this.txtDetAnteriorAnios.Size = new System.Drawing.Size(100, 21);
+            this.txtDetAnteriorAnios.TabIndex = 4;
             // 
             // chkAgotoCondena
             // 
@@ -382,6 +443,7 @@
             // 
             // gboxDatosGenerales
             // 
+            this.gboxDatosGenerales.Controls.Add(this.chkEsCausaPrincipal);
             this.gboxDatosGenerales.Controls.Add(this.btnEditar);
             this.gboxDatosGenerales.Controls.Add(this.cmbOtroJuzgado);
             this.gboxDatosGenerales.Controls.Add(this.label16);
@@ -412,7 +474,7 @@
             this.gboxDatosGenerales.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gboxDatosGenerales.Location = new System.Drawing.Point(7, 50);
             this.gboxDatosGenerales.Name = "gboxDatosGenerales";
-            this.gboxDatosGenerales.Size = new System.Drawing.Size(526, 437);
+            this.gboxDatosGenerales.Size = new System.Drawing.Size(526, 488);
             this.gboxDatosGenerales.TabIndex = 4;
             this.gboxDatosGenerales.TabStop = false;
             this.gboxDatosGenerales.Text = "Datos generales";
@@ -424,7 +486,7 @@
             this.btnEditar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEditar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEditar.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnEditar.Location = new System.Drawing.Point(201, 386);
+            this.btnEditar.Location = new System.Drawing.Point(201, 441);
             this.btnEditar.Name = "btnEditar";
             this.btnEditar.Size = new System.Drawing.Size(98, 30);
             this.btnEditar.TabIndex = 13;
@@ -581,7 +643,7 @@
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardar.ForeColor = System.Drawing.Color.Green;
-            this.btnGuardar.Location = new System.Drawing.Point(305, 385);
+            this.btnGuardar.Location = new System.Drawing.Point(305, 440);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(98, 30);
             this.btnGuardar.TabIndex = 14;
@@ -597,7 +659,7 @@
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelar.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnCancelar.Location = new System.Drawing.Point(409, 385);
+            this.btnCancelar.Location = new System.Drawing.Point(409, 440);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(98, 30);
             this.btnCancelar.TabIndex = 15;
@@ -866,65 +928,18 @@
             this.btnCerrar.UseVisualStyleBackColor = false;
             this.btnCerrar.Click += new System.EventHandler(this.btnCerrar_Click);
             // 
-            // label9
+            // chkEsCausaPrincipal
             // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(127, 65);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(94, 13);
-            this.label9.TabIndex = 315;
-            this.label9.Text = "DET ANT MESES";
-            // 
-            // txtDetAnteriorMeses
-            // 
-            this.txtDetAnteriorMeses.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDetAnteriorMeses.Enabled = false;
-            this.txtDetAnteriorMeses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDetAnteriorMeses.Location = new System.Drawing.Point(130, 80);
-            this.txtDetAnteriorMeses.Name = "txtDetAnteriorMeses";
-            this.txtDetAnteriorMeses.Size = new System.Drawing.Size(100, 21);
-            this.txtDetAnteriorMeses.TabIndex = 5;
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(245, 65);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(82, 13);
-            this.label10.TabIndex = 314;
-            this.label10.Text = "DET ANT DIAS";
-            // 
-            // txtDetAnteriorDias
-            // 
-            this.txtDetAnteriorDias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDetAnteriorDias.Enabled = false;
-            this.txtDetAnteriorDias.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDetAnteriorDias.Location = new System.Drawing.Point(248, 80);
-            this.txtDetAnteriorDias.Name = "txtDetAnteriorDias";
-            this.txtDetAnteriorDias.Size = new System.Drawing.Size(100, 21);
-            this.txtDetAnteriorDias.TabIndex = 6;
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(8, 65);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(87, 13);
-            this.label11.TabIndex = 313;
-            this.label11.Text = "DET ANT AÑOS";
-            // 
-            // txtDetAnteriorAnios
-            // 
-            this.txtDetAnteriorAnios.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtDetAnteriorAnios.Enabled = false;
-            this.txtDetAnteriorAnios.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDetAnteriorAnios.Location = new System.Drawing.Point(11, 80);
-            this.txtDetAnteriorAnios.Name = "txtDetAnteriorAnios";
-            this.txtDetAnteriorAnios.Size = new System.Drawing.Size(100, 21);
-            this.txtDetAnteriorAnios.TabIndex = 4;
+            this.chkEsCausaPrincipal.AutoSize = true;
+            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEsCausaPrincipal.Enabled = false;
+            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(9, 396);
+            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
+            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
+            this.chkEsCausaPrincipal.TabIndex = 316;
+            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
+            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
             // 
             // FormCausaAdministrar
             // 
@@ -1036,5 +1051,6 @@
         private System.Windows.Forms.TextBox txtDetAnteriorDias;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.TextBox txtDetAnteriorAnios;
+        private System.Windows.Forms.CheckBox chkEsCausaPrincipal;
     }
 }

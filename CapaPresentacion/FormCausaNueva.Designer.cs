@@ -58,11 +58,13 @@
             this.label46 = new System.Windows.Forms.Label();
             this.dtpFechaUltimaDetencion = new System.Windows.Forms.DateTimePicker();
             this.label77 = new System.Windows.Forms.Label();
+            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.groupNueva.SuspendLayout();
             this.SuspendLayout();
             // 
             // groupNueva
             // 
+            this.groupNueva.Controls.Add(this.chkEsCausaPrincipal);
             this.groupNueva.Controls.Add(this.label3);
             this.groupNueva.Controls.Add(this.txtIdIngreso);
             this.groupNueva.Controls.Add(this.cmbOtroJuzgado);
@@ -93,7 +95,7 @@
             this.groupNueva.Controls.Add(this.label77);
             this.groupNueva.Location = new System.Drawing.Point(9, 4);
             this.groupNueva.Name = "groupNueva";
-            this.groupNueva.Size = new System.Drawing.Size(529, 490);
+            this.groupNueva.Size = new System.Drawing.Size(529, 530);
             this.groupNueva.TabIndex = 218;
             this.groupNueva.TabStop = false;
             this.groupNueva.Text = "Nueva ";
@@ -259,7 +261,7 @@
             this.btnGuardar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardar.ForeColor = System.Drawing.Color.Green;
-            this.btnGuardar.Location = new System.Drawing.Point(306, 441);
+            this.btnGuardar.Location = new System.Drawing.Point(306, 488);
             this.btnGuardar.Name = "btnGuardar";
             this.btnGuardar.Size = new System.Drawing.Size(98, 30);
             this.btnGuardar.TabIndex = 12;
@@ -274,7 +276,7 @@
             this.btnCancelar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelar.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnCancelar.Location = new System.Drawing.Point(411, 441);
+            this.btnCancelar.Location = new System.Drawing.Point(411, 488);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(98, 30);
             this.btnCancelar.TabIndex = 13;
@@ -377,12 +379,24 @@
             this.label77.TabIndex = 212;
             this.label77.Text = "FECHA ULTIMA DETENCION";
             // 
+            // chkEsCausaPrincipal
+            // 
+            this.chkEsCausaPrincipal.AutoSize = true;
+            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(11, 447);
+            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
+            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
+            this.chkEsCausaPrincipal.TabIndex = 317;
+            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
+            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
+            // 
             // FormCausaNueva
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(553, 501);
+            this.ClientSize = new System.Drawing.Size(553, 546);
             this.Controls.Add(this.groupNueva);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
@@ -429,5 +443,6 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TextBox txtIdIngreso;
+        private System.Windows.Forms.CheckBox chkEsCausaPrincipal;
     }
 }
