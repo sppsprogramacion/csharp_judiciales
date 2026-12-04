@@ -1576,7 +1576,6 @@
             this.dtgvCausas.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgvCausas.Location = new System.Drawing.Point(6, 20);
             this.dtgvCausas.Name = "dtgvCausas";
-            this.dtgvCausas.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgvCausas.Size = new System.Drawing.Size(1036, 115);
             this.dtgvCausas.TabIndex = 2;
             this.dtgvCausas.KeyDown += new System.Windows.Forms.KeyEventHandler(this.dtgvCausas_KeyDown_1);

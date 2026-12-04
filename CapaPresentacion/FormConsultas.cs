@@ -25,32 +25,42 @@ namespace CapaPresentacion
 
             FormularioAyudas.AjustarFormulario(this);
 
-            NInterno nInterno = new NInterno();
-            List<DInterno> listaInternos = new List<DInterno>();
+            NIngresoInterno nIngresoInterno = new NIngresoInterno();
+            List<DIngresoInterno> listaIngresoInternos = new List<DIngresoInterno>();
 
             this.Enabled = false;
-            (List<DInterno> listaInternosEncontrados, string errorResponse) = await nInterno.ListaInternoSTodosXUnidad();
+            (List<DIngresoInterno> listaIngresoInternosEncontrados, string errorResponse) = await nIngresoInterno.ListaIngresoInternosXOrganismo();
             this.Enabled = true;
 
-            if (listaInternosEncontrados == null)
+            if (listaIngresoInternosEncontrados == null)
             {
                 MessageBox.Show(errorResponse, "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            listaInternos = listaInternosEncontrados;
+            this.CargarDatagrid(listaIngresoInternosEncontrados);
 
+            
+        }
+
+        //CARGAR DATAGRID
+        private void CargarDatagrid(List<DIngresoInterno> listaInternos)
+        {
             var datosFiltrados = listaInternos
                 .Select(c => new
                 {
-                    ID = c.id_interno,
-                    Apellido = c.apellido,
-                    Nombre = c.nombre,
-                    Prontuario = c.prontuario,
-                    NumAlc1 = c.num_alc_1,
-                    NumAlc2 = c.num_alc_2,
-                    NumAlc3 = c.num_alc_3,
-                    Sexo = c.sexo.sexo
+                    ID = c.interno.id_interno,
+                    Apellido = c.interno.apellido,
+                    Nombre = c.interno.nombre,
+                    Prontuario = c.interno.prontuario,
+                    NumAlc1 = c.interno.num_alc_1,
+                    NumAlc2 = c.interno.num_alc_2,
+                    NumAlc3 = c.interno.num_alc_3,
+                    Sexo = c.interno.sexo.sexo,
+                    FechaIngresoSPPS = c.fecha_primer_ingreso,
+                    Expediente = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .expediente ?? ""
 
                 })
                 .ToList();
@@ -64,17 +74,18 @@ namespace CapaPresentacion
             }
             else
             {
-                dtgvInternos.Columns[0].Width = 90;
+                dtgvInternos.Columns[0].Width = 50;
                 dtgvInternos.Columns[1].Width = 200;
                 dtgvInternos.Columns[2].Width = 200;
-                dtgvInternos.Columns[3].Width = 90;
-                dtgvInternos.Columns[4].Width = 90;
-                dtgvInternos.Columns[5].Width = 90;
-                dtgvInternos.Columns[6].Width = 90;
-                dtgvInternos.Columns[7].Width = 90;
+                dtgvInternos.Columns[3].Width = 70;
+                dtgvInternos.Columns[4].Width = 70;
+                dtgvInternos.Columns[5].Width = 70;
+                dtgvInternos.Columns[6].Width = 70;
+                dtgvInternos.Columns[7].Width = 70;
 
                 dtgvInternos.Focus();
             }
         }
+        //FIN CARGAR DATA GRID
     }
 }

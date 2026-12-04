@@ -70,6 +70,8 @@ namespace CapaDatos
         public int usuario_carga_id { get; set; }
         public DUsuario usuario_carga { get; set; }
         public bool eliminado { get; set; }
-        
+
+        public List<DCausa> causas { get; set; }
+
     }
 }

@@ -22,6 +22,20 @@ namespace CapaNegocio
         }
         //FIN CREAR INTERNO......................................................
 
+
+        //RETORNAR LISTA X ORGANISMO
+        public async Task<(List<DIngresoInterno>, string error)> ListaIngresoInternosXOrganismo()
+        {
+            IIngresoInernoDao ingresoInernoDao = new IngresoInternoDaoImplement();
+
+            (List<DIngresoInterno> listaIngresoInternos, string error) = await ingresoInernoDao.ListaIngresosXOrganismo();
+
+            return (listaIngresoInternos, error);
+        }
+        //FIN RETORNAR LISTA X ORGANISMO..................................
+
+
+
         //RETORNAR  X ID INTERNO
         public async Task<(DIngresoInterno, string error)> BuscarxInterno(int id_interno)
         {

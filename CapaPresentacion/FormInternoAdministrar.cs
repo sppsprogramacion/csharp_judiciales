@@ -1291,6 +1291,7 @@ namespace CapaPresentacion
                 .Select(c => new
                 {
                     Id = c.id_causa,
+                    Expediente = c.expediente,
                     Causa = c.causa,
                     TipoDelito = c.tipo_delito.tipo_delito,
                     PrisionReclusion = c.prision_reclusion.prision_reclusion,
@@ -1302,7 +1303,8 @@ namespace CapaPresentacion
                     OrganismoCarga = c.organismo_carga.organismo,
                     Usuario = c.usuario_carga.apellido + " " + c.usuario_carga.nombre,
                     Unificada = c.esta_unificada,
-                    AgotoCondena = c.agoto_condena
+                    AgotoCondena = c.agoto_condena,
+                    EsPrincipal = c.es_principal
 
                 })
                 .ToList();
@@ -1323,10 +1325,20 @@ namespace CapaPresentacion
             else
             {
 
-                dtgvCausas.Columns[1].Width = 200;
+                dtgvCausas.Columns[2].Width = 200;
                 dtgvCausas.Focus();
             }
-                        
+
+            foreach (DataGridViewRow row in dtgvCausas.Rows)
+            {
+                if (row.Cells["EsPrincipal"].Value != null && Convert.ToBoolean(row.Cells["EsPrincipal"].Value) == true)
+                {
+                    row.DefaultCellStyle.BackColor = Color.LightGreen; // Cambiar color de fondo
+                    row.DefaultCellStyle.ForeColor = Color.Black;    // Cambiar color del texto
+                }
+
+            }
+
 
         } 
         //FIN METODO PARA OBTENER LA LISTA DE CAUSAS EN UN DATA GRID ...........

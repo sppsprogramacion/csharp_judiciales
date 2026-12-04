@@ -56,7 +56,7 @@ namespace CapaNegocio
         }
         //FIN RETORNAR X APELLIDO GENERAL..................................
 
-        //RETORNAR X APELLIDO
+        //RETORNAR X PRONTUARIO
         public async Task<(List<DInterno>, string error)> ListaInternosXProntuario(int prontuario)
         {
             IInternosDao internoDao = new InternoDaoImplement();
@@ -65,7 +65,7 @@ namespace CapaNegocio
 
             return (listaInternos, error);
         }
-        //FIN RETORNAR X APELLIDO..................................
+        //FIN RETORNAR X PRONTUARIO..................................
 
         //RETORNAR  X ID
         public async Task<(DInterno, string error)> BuscarInternoXID(int id)
