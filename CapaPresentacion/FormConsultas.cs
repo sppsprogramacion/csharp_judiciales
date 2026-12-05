@@ -1,6 +1,7 @@
 ﻿using CapaDatos;
 using CapaNegocio;
 using CapaPresentacion.FuncionesGenerales;
+using CommonCache;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -49,7 +50,7 @@ namespace CapaPresentacion
             var datosFiltrados = listaInternos
                 .Select(c => new
                 {
-                    ID = c.interno.id_interno,
+                    IdInerno = c.interno.id_interno,
                     Apellido = c.interno.apellido,
                     Nombre = c.interno.nombre,
                     Prontuario = c.interno.prontuario,
@@ -58,9 +59,19 @@ namespace CapaPresentacion
                     NumAlc3 = c.interno.num_alc_3,
                     Sexo = c.interno.sexo.sexo,
                     FechaIngresoSPPS = c.fecha_primer_ingreso,
+                    EstadoProcesal = c.estado_procesal.estado_procesal,
+                    Jurisdiccion = c.jurisdiccion.jurisdiccion,
+                    Reingreso = c.reingreso.reingreso,
+
                     Expediente = c.causas?
                             .FirstOrDefault(x => x.es_principal == true)?
-                            .expediente ?? ""
+                            .expediente ?? "",
+                    Causa = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .causa ?? "",
+                    Juzgado = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .juzgado.juzgado ?? ""
 
                 })
                 .ToList();
@@ -84,6 +95,60 @@ namespace CapaPresentacion
                 dtgvInternos.Columns[7].Width = 70;
 
                 dtgvInternos.Focus();
+            }
+        }
+
+        private async void dtgvInternos_KeyDown(object sender, KeyEventArgs e)
+        {
+            //AL PRESIONAR ENTER MOSTRAR EL TRAMITE
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                int idInterno = Convert.ToInt32(dtgvInternos.CurrentRow.Cells["IdInerno"].Value.ToString());
+
+                if (dtgvInternos.SelectedRows.Count > 0)
+                {
+                    if (idInterno > 0)
+                    {
+                        NIngresoInterno nIngreso = new NIngresoInterno();
+                        this.Enabled = false;
+                        (DIngresoInterno ingresoInterno, string errorResponse) = await nIngreso.BuscarxInterno(idInterno);
+                        this.Enabled = true;
+
+                        if (ingresoInterno == null)
+                        {
+                            if (errorResponse != null)
+                            {
+                                MessageBox.Show(errorResponse, "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                return;
+                            }
+                            MessageBox.Show("El interno no se encuentra alojado en una unidad", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            FormInternoVer formInternoVer = new FormInternoVer(null, idInterno, "consulta");
+                            formInternoVer.ShowDialog();
+                        }
+                        else
+                        {
+                            if (ingresoInterno.organismo_alojamiento_id == CurrentUser.Instance.organismo.id_organismo)
+                            {
+                                FormInternoAdministrar forminternoadministrar = new FormInternoAdministrar(ingresoInterno);
+                                forminternoadministrar.ShowDialog();
+
+                            }
+                            else
+                            {
+                                FormInternoVer formInternoVer = new FormInternoVer(ingresoInterno, ingresoInterno.interno_id, "consulta");
+                                formInternoVer.ShowDialog();
+
+                            }
+                        }
+
+                    }
+                    else
+                    {
+                        MessageBox.Show("Debe seleccionar un interno.");
+                    }
+                }
             }
         }
         //FIN CARGAR DATA GRID
