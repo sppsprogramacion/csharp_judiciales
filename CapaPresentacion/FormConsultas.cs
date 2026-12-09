@@ -62,17 +62,78 @@ namespace CapaPresentacion
                     EstadoProcesal = c.estado_procesal.estado_procesal,
                     Jurisdiccion = c.jurisdiccion.jurisdiccion,
                     Reingreso = c.reingreso.reingreso,
-
+                    FechaAlojamiento = c.fecha_alojamiento,
+                    Defensor = c.tipo_defensor.tipo_defensor,
+                    Abogado = c.abogado,
                     Expediente = c.causas?
                             .FirstOrDefault(x => x.es_principal == true)?
                             .expediente ?? "",
                     Causa = c.causas?
                             .FirstOrDefault(x => x.es_principal == true)?
                             .causa ?? "",
+                    PrisionReclusion = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .prision_reclusion.prision_reclusion ?? "",
+                    TipoDelito = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .tipo_delito.tipo_delito ?? "",
+                    EstadoProcesalCausa = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .estado_procesal.estado_procesal ?? "",
+                    JurisdiccionCausa = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .jurisdiccion.jurisdiccion ?? "",
                     Juzgado = c.causas?
                             .FirstOrDefault(x => x.es_principal == true)?
-                            .juzgado.juzgado ?? ""
-
+                            .juzgado.juzgado ?? "",
+                    Reincidencia = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .reincidencia.reincidencia ?? "",
+                    DefensorCausa = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .tipo_defensor.tipo_defensor ?? "",
+                    AbogadoCausa = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .abogado ?? "",
+                    TieneComputo = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .tiene_computo ?? false,
+                    UltimaDetencion = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .fecha_ultima_detencion,
+                    FechaCondena = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .fecha_condena.ToString() ?? "",
+                    DetaAntAnios = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .detencion_anterior_anios,
+                    DetaAntMeses = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .detencion_anterior_meses,
+                    DetaAntDias = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .detencion_anterior_dias,
+                    TribunalCondena = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .tribunal_condena.juzgado ?? "",
+                    PenaAnios = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .pena_anios,
+                    PenaMeses = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .pena_meses,
+                    PenaDias = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .pena_dias,
+                    FechaCumple = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .fecha_cumple_pena.ToString() ?? "",
+                    EstaUnificada = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .esta_unificada ?? false,
+                    AgotoCondena = c.causas?
+                            .FirstOrDefault(x => x.es_principal == true)?
+                            .agoto_condena ?? false,
                 })
                 .ToList();
 
