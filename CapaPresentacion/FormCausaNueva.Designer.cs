@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormCausaNueva));
             this.groupNueva = new System.Windows.Forms.GroupBox();
+            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.label3 = new System.Windows.Forms.Label();
             this.txtIdIngreso = new System.Windows.Forms.TextBox();
             this.cmbOtroJuzgado = new System.Windows.Forms.ComboBox();
@@ -58,7 +59,6 @@
             this.label46 = new System.Windows.Forms.Label();
             this.dtpFechaUltimaDetencion = new System.Windows.Forms.DateTimePicker();
             this.label77 = new System.Windows.Forms.Label();
-            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.groupNueva.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -99,6 +99,18 @@
             this.groupNueva.TabIndex = 218;
             this.groupNueva.TabStop = false;
             this.groupNueva.Text = "Nueva ";
+            // 
+            // chkEsCausaPrincipal
+            // 
+            this.chkEsCausaPrincipal.AutoSize = true;
+            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(11, 447);
+            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
+            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
+            this.chkEsCausaPrincipal.TabIndex = 317;
+            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
+            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
             // 
             // label3
             // 
@@ -290,9 +302,9 @@
             this.label38.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label38.Location = new System.Drawing.Point(342, 123);
             this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(83, 15);
+            this.label38.Size = new System.Drawing.Size(63, 15);
             this.label38.TabIndex = 219;
-            this.label38.Text = "EXPEDIENTE";
+            this.label38.Text = "N° CAUSA";
             // 
             // txtExpediente
             // 
@@ -378,18 +390,6 @@
             this.label77.Size = new System.Drawing.Size(166, 15);
             this.label77.TabIndex = 212;
             this.label77.Text = "FECHA ULTIMA DETENCION";
-            // 
-            // chkEsCausaPrincipal
-            // 
-            this.chkEsCausaPrincipal.AutoSize = true;
-            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
-            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(11, 447);
-            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
-            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
-            this.chkEsCausaPrincipal.TabIndex = 317;
-            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
-            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
             // 
             // FormCausaNueva
             // 

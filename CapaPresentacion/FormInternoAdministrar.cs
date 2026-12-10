@@ -1291,7 +1291,7 @@ namespace CapaPresentacion
                 .Select(c => new
                 {
                     Id = c.id_causa,
-                    Expediente = c.expediente,
+                    NumCausa = c.expediente,
                     Causa = c.causa,
                     TipoDelito = c.tipo_delito.tipo_delito,
                     PrisionReclusion = c.prision_reclusion.prision_reclusion,

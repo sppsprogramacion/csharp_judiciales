@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormInternoAdministrar));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.tabInterno = new System.Windows.Forms.TabControl();
             this.tabDatosPrincipales = new System.Windows.Forms.TabPage();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
@@ -309,6 +309,10 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
+            this.label98 = new System.Windows.Forms.Label();
+            this.txtExpedienteGar = new System.Windows.Forms.TextBox();
+            this.label99 = new System.Windows.Forms.Label();
+            this.txtExpedienteEje = new System.Windows.Forms.TextBox();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -1618,6 +1622,10 @@
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.label99);
+            this.groupBox2.Controls.Add(this.txtExpedienteEje);
+            this.groupBox2.Controls.Add(this.label98);
+            this.groupBox2.Controls.Add(this.txtExpedienteGar);
             this.groupBox2.Controls.Add(this.label20);
             this.groupBox2.Controls.Add(this.txtDetalleProceSpps);
             this.groupBox2.Controls.Add(this.label21);
@@ -2038,10 +2046,10 @@
             this.dtgHistorialProcesal.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgHistorialProcesal.Location = new System.Drawing.Point(12, 68);
             this.dtgHistorialProcesal.Name = "dtgHistorialProcesal";
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
-            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dtgHistorialProcesal.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgHistorialProcesal.Size = new System.Drawing.Size(1033, 579);
             this.dtgHistorialProcesal.TabIndex = 63;
@@ -3649,6 +3657,44 @@
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
             // 
+            // label98
+            // 
+            this.label98.AutoSize = true;
+            this.label98.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label98.Location = new System.Drawing.Point(524, 146);
+            this.label98.Name = "label98";
+            this.label98.Size = new System.Drawing.Size(101, 13);
+            this.label98.TabIndex = 287;
+            this.label98.Text = "EXPEDIENTE GAR";
+            // 
+            // txtExpedienteGar
+            // 
+            this.txtExpedienteGar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtExpedienteGar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtExpedienteGar.Location = new System.Drawing.Point(527, 161);
+            this.txtExpedienteGar.Name = "txtExpedienteGar";
+            this.txtExpedienteGar.Size = new System.Drawing.Size(165, 21);
+            this.txtExpedienteGar.TabIndex = 286;
+            // 
+            // label99
+            // 
+            this.label99.AutoSize = true;
+            this.label99.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label99.Location = new System.Drawing.Point(699, 146);
+            this.label99.Name = "label99";
+            this.label99.Size = new System.Drawing.Size(97, 13);
+            this.label99.TabIndex = 289;
+            this.label99.Text = "EXPEDIENTE EJE";
+            // 
+            // txtExpedienteEje
+            // 
+            this.txtExpedienteEje.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtExpedienteEje.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtExpedienteEje.Location = new System.Drawing.Point(702, 161);
+            this.txtExpedienteEje.Name = "txtExpedienteEje";
+            this.txtExpedienteEje.Size = new System.Drawing.Size(165, 21);
+            this.txtExpedienteEje.TabIndex = 288;
+            // 
             // FormInternoAdministrar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -3999,5 +4045,9 @@
         private System.Windows.Forms.Button btnEditarProntuario;
         private System.Windows.Forms.DateTimePicker dtpFechaConductaConcepto;
         private System.Windows.Forms.Label label97;
+        private System.Windows.Forms.Label label98;
+        private System.Windows.Forms.TextBox txtExpedienteGar;
+        private System.Windows.Forms.Label label99;
+        private System.Windows.Forms.TextBox txtExpedienteEje;
     }
 }

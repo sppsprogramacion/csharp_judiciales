@@ -58,6 +58,7 @@
             this.btnCancelarCondena = new System.Windows.Forms.Button();
             this.btnQuitarDatosCondena = new System.Windows.Forms.Button();
             this.gboxDatosGenerales = new System.Windows.Forms.GroupBox();
+            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.btnEditar = new System.Windows.Forms.Button();
             this.cmbOtroJuzgado = new System.Windows.Forms.ComboBox();
             this.label16 = new System.Windows.Forms.Label();
@@ -99,7 +100,6 @@
             this.btnGuardarQuitarCondena = new System.Windows.Forms.Button();
             this.btnCancelarQuitarCondena = new System.Windows.Forms.Button();
             this.btnCerrar = new System.Windows.Forms.Button();
-            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
             this.gboxDadosCondena.SuspendLayout();
             this.gboxDatosGenerales.SuspendLayout();
             this.gboxQuitarCondena.SuspendLayout();
@@ -479,6 +479,19 @@
             this.gboxDatosGenerales.TabStop = false;
             this.gboxDatosGenerales.Text = "Datos generales";
             // 
+            // chkEsCausaPrincipal
+            // 
+            this.chkEsCausaPrincipal.AutoSize = true;
+            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEsCausaPrincipal.Enabled = false;
+            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(9, 396);
+            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
+            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
+            this.chkEsCausaPrincipal.TabIndex = 316;
+            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
+            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
+            // 
             // btnEditar
             // 
             this.btnEditar.BackColor = System.Drawing.Color.White;
@@ -673,9 +686,9 @@
             this.label36.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label36.Location = new System.Drawing.Point(340, 86);
             this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(75, 13);
+            this.label36.Size = new System.Drawing.Size(58, 13);
             this.label36.TabIndex = 285;
-            this.label36.Text = "EXPEDIENTE";
+            this.label36.Text = "N° CAUSA";
             // 
             // txtExpediente
             // 
@@ -927,19 +940,6 @@
             this.btnCerrar.Text = "Cerrar";
             this.btnCerrar.UseVisualStyleBackColor = false;
             this.btnCerrar.Click += new System.EventHandler(this.btnCerrar_Click);
-            // 
-            // chkEsCausaPrincipal
-            // 
-            this.chkEsCausaPrincipal.AutoSize = true;
-            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
-            this.chkEsCausaPrincipal.Enabled = false;
-            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(9, 396);
-            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
-            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
-            this.chkEsCausaPrincipal.TabIndex = 316;
-            this.chkEsCausaPrincipal.Text = "ES CAUSA PRINCIPAL";
-            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
             // 
             // FormCausaAdministrar
             // 
