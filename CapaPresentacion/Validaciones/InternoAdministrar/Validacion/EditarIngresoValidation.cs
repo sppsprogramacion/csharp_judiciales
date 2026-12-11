@@ -61,6 +61,9 @@ namespace CapaPresentacion.Validaciones.InternoAdministrar.Validacion
             RuleFor(x => x.txtAbogado)
                 .Cascade(CascadeMode.Stop)
                 .MaximumLength(200).WithMessage("abogado debe tener maximo 200 caracteres.");
+            RuleFor(x => x.txtExpedienteEje)
+                .Cascade(CascadeMode.Stop)
+                .MaximumLength(200).WithMessage("El expediente debe tener maximo 50 caracteres.");
 
         }
 

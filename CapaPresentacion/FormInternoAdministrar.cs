@@ -161,6 +161,7 @@ namespace CapaPresentacion
             dtpFechaAlojamiento.Value = this.ingresoInternoGlobal.fecha_alojamiento;
             cmbTipoDefensor.Text = this.ingresoInternoGlobal.tipo_defensor.tipo_defensor;
             txtAbogado.Text = this.ingresoInternoGlobal.abogado;
+            txtExpedienteEje.Text = this.ingresoInternoGlobal.expediente_juicio;
 
             //datos egreso
             this.CargarControlesEgreso();
@@ -1000,6 +1001,7 @@ namespace CapaPresentacion
                 txtNumeroReingreso = txtNumeroReingreso.Text,
                 cmbTipoDefensor = cmbTipoDefensor.SelectedValue?.ToString() ?? string.Empty,
                 txtAbogado = txtAbogado.Text,
+                txtExpedienteEje = txtExpedienteEje.Text,
             };
 
             var validator = new EditarIngresoValidation();
@@ -1034,7 +1036,8 @@ namespace CapaPresentacion
                 numero_reingreso = Convert.ToInt32(txtNumeroReingreso.Text),
                 fecha_alojamiento = dtpFechaAlojamiento.Value,
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
-                abogado = txtAbogado.Text
+                abogado = txtAbogado.Text,
+                expediente_juicio = txtExpedienteEje.Text,
             };
 
             string dataIngresoEnviar = JsonConvert.SerializeObject(data);
@@ -1075,6 +1078,7 @@ namespace CapaPresentacion
             dtpFechaAlojamiento.Enabled = valor;
             cmbTipoDefensor.Enabled = valor;
             txtAbogado.Enabled = valor;
+            txtExpedienteEje.Enabled = valor;
 
             btnEditarIngreso.Enabled = !valor;
             btnGuardarIngreso.Enabled = valor;

@@ -44,6 +44,79 @@ namespace CapaPresentacion
             
         }
 
+        
+        private async void dtgvInternos_KeyDown(object sender, KeyEventArgs e)
+        {
+            //AL PRESIONAR ENTER MOSTRAR EL TRAMITE
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                int idInterno = Convert.ToInt32(dtgvInternos.CurrentRow.Cells["IdInerno"].Value.ToString());
+
+                if (dtgvInternos.SelectedRows.Count > 0)
+                {
+                    if (idInterno > 0)
+                    {
+                        NIngresoInterno nIngreso = new NIngresoInterno();
+                        this.Enabled = false;
+                        (DIngresoInterno ingresoInterno, string errorResponse) = await nIngreso.BuscarxInterno(idInterno);
+                        this.Enabled = true;
+
+                        if (ingresoInterno == null)
+                        {
+                            if (errorResponse != null)
+                            {
+                                MessageBox.Show(errorResponse, "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                return;
+                            }
+                            MessageBox.Show("El interno no se encuentra alojado en una unidad", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            FormInternoVer formInternoVer = new FormInternoVer(null, idInterno, "consulta");
+                            formInternoVer.ShowDialog();
+                        }
+                        else
+                        {
+                            if (ingresoInterno.organismo_alojamiento_id == CurrentUser.Instance.organismo.id_organismo)
+                            {
+                                FormInternoAdministrar forminternoadministrar = new FormInternoAdministrar(ingresoInterno);
+                                forminternoadministrar.ShowDialog();
+
+                            }
+                            else
+                            {
+                                FormInternoVer formInternoVer = new FormInternoVer(ingresoInterno, ingresoInterno.interno_id, "consulta");
+                                formInternoVer.ShowDialog();
+
+                            }
+                        }
+
+                    }
+                    else
+                    {
+                        MessageBox.Show("Debe seleccionar un interno.");
+                    }
+                }
+            }
+        }
+
+        private async void btnVerInternos_Click(object sender, EventArgs e)
+        {
+            NIngresoInterno nIngresoInterno = new NIngresoInterno();
+            List<DIngresoInterno> listaIngresoInternos = new List<DIngresoInterno>();
+
+            this.Enabled = false;
+            (List<DIngresoInterno> listaIngresoInternosEncontrados, string errorResponse) = await nIngresoInterno.ListaIngresoInternosXOrganismo();
+            this.Enabled = true;
+
+            if (listaIngresoInternosEncontrados == null)
+            {
+                MessageBox.Show(errorResponse, "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            this.CargarDatagrid(listaIngresoInternosEncontrados);
+        }
+
         //CARGAR DATAGRID
         private void CargarDatagrid(List<DIngresoInterno> listaInternos)
         {
@@ -61,11 +134,12 @@ namespace CapaPresentacion
                     FechaIngresoSPPS = c.fecha_primer_ingreso,
                     EstadoProcesal = c.estado_procesal.estado_procesal,
                     Jurisdiccion = c.jurisdiccion.jurisdiccion,
+                    Expediente = c.expediente_juicio,
                     Reingreso = c.reingreso.reingreso,
                     FechaAlojamiento = c.fecha_alojamiento,
                     Defensor = c.tipo_defensor.tipo_defensor,
                     Abogado = c.abogado,
-                    Expediente = c.causas?
+                    NumCausa = c.causas?
                             .FirstOrDefault(x => x.es_principal == true)?
                             .expediente ?? "",
                     Causa = c.causas?
@@ -159,59 +233,6 @@ namespace CapaPresentacion
             }
         }
 
-        private async void dtgvInternos_KeyDown(object sender, KeyEventArgs e)
-        {
-            //AL PRESIONAR ENTER MOSTRAR EL TRAMITE
-            if (e.KeyCode == Keys.Enter)
-            {
-                e.SuppressKeyPress = true;
-
-                int idInterno = Convert.ToInt32(dtgvInternos.CurrentRow.Cells["IdInerno"].Value.ToString());
-
-                if (dtgvInternos.SelectedRows.Count > 0)
-                {
-                    if (idInterno > 0)
-                    {
-                        NIngresoInterno nIngreso = new NIngresoInterno();
-                        this.Enabled = false;
-                        (DIngresoInterno ingresoInterno, string errorResponse) = await nIngreso.BuscarxInterno(idInterno);
-                        this.Enabled = true;
-
-                        if (ingresoInterno == null)
-                        {
-                            if (errorResponse != null)
-                            {
-                                MessageBox.Show(errorResponse, "Internos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                                return;
-                            }
-                            MessageBox.Show("El interno no se encuentra alojado en una unidad", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                            FormInternoVer formInternoVer = new FormInternoVer(null, idInterno, "consulta");
-                            formInternoVer.ShowDialog();
-                        }
-                        else
-                        {
-                            if (ingresoInterno.organismo_alojamiento_id == CurrentUser.Instance.organismo.id_organismo)
-                            {
-                                FormInternoAdministrar forminternoadministrar = new FormInternoAdministrar(ingresoInterno);
-                                forminternoadministrar.ShowDialog();
-
-                            }
-                            else
-                            {
-                                FormInternoVer formInternoVer = new FormInternoVer(ingresoInterno, ingresoInterno.interno_id, "consulta");
-                                formInternoVer.ShowDialog();
-
-                            }
-                        }
-
-                    }
-                    else
-                    {
-                        MessageBox.Show("Debe seleccionar un interno.");
-                    }
-                }
-            }
-        }
         //FIN CARGAR DATA GRID
     }
 }

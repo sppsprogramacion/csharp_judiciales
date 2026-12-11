@@ -34,6 +34,7 @@ namespace CapaDatos
         public int tipo_defensor_id { get; set; }
         public DTipoDefensor tipo_defensor { get; set; }
         public string abogado { get; set; }
+        public string expediente_juicio { get; set; }
         public int pabellon_id { get; set; }
         public DPabellon pabellon { get; set; }
         public string celda { get; set; }

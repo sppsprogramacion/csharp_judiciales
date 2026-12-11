@@ -54,6 +54,7 @@ namespace CapaPresentacion.Validaciones.InternoAdministrar.Datos
         public DateTime dtpFechaAlojamiento { get; set; }
         public string cmbTipoDefensor { get; set; }
         public string txtAbogado { get; set; }
+        public string txtExpedienteEje { get; set; }
 
 
     }
