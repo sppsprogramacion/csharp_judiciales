@@ -114,6 +114,8 @@ namespace CapaPresentacion
                 return;
             }
 
+            
+
             this.CargarDatagrid(listaIngresoInternosEncontrados);
         }
 
@@ -212,6 +214,8 @@ namespace CapaPresentacion
                 .ToList();
 
             dtgvInternos.DataSource = datosFiltrados;
+
+            lblTotalInternos.Text = listaInternos.Count.ToString();
 
             if (listaInternos.Count == 0)
             {

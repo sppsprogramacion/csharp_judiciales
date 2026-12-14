@@ -567,5 +567,7 @@ namespace CapaPresentacion
             this.DialogResult = DialogResult.OK; // Para indicar que cerró bien
             this.Close();
         }
+
+       
     }
 }
