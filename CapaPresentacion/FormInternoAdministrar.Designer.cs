@@ -1576,7 +1576,7 @@
             // dtgvCausas
             // 
             this.dtgvCausas.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dtgvCausas.Location = new System.Drawing.Point(6, 20);
+            this.dtgvCausas.Location = new System.Drawing.Point(6, 22);
             this.dtgvCausas.Name = "dtgvCausas";
             this.dtgvCausas.Size = new System.Drawing.Size(1036, 115);
             this.dtgvCausas.TabIndex = 2;
