@@ -55,6 +55,9 @@ namespace CapaPresentacion.Validaciones.CausaNueva.Validacion
                 .Cascade(CascadeMode.Stop)
                 .NotNull().WithMessage("Debe ingresar un valor para Otro Juzgado.")
                 .NotEmpty().WithMessage("Debe ingresar un valor para Otro juzgado.");
+            RuleFor(x => x.txtDetalleJuzgado)
+                .Cascade(CascadeMode.Stop)
+                .MaximumLength(1500).WithMessage("detalle juzgado debe tener maximo 1500 caracteres.");
             RuleFor(x => x.cmbReincidencia)
                 .Cascade(CascadeMode.Stop)
                 .NotNull().WithMessage("Debe ingresar un valor para reincidencia.")

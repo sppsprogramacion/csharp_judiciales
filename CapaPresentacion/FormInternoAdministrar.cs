@@ -2534,6 +2534,11 @@ namespace CapaPresentacion
                 MessageBox.Show(errorResponse, "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void btnVerExpedientes_Click(object sender, EventArgs e)
+        {
+
+        }
         #endregion DOMICILIOS
         //FIN REGION DOMICILIOS.......................................................
         //........................................................................

@@ -140,9 +140,9 @@
             this.gboxDadosCondena.Controls.Add(this.btnGuardarCondena);
             this.gboxDadosCondena.Controls.Add(this.btnCancelarCondena);
             this.gboxDadosCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.gboxDadosCondena.Location = new System.Drawing.Point(542, 49);
+            this.gboxDadosCondena.Location = new System.Drawing.Point(577, 49);
             this.gboxDadosCondena.Name = "gboxDadosCondena";
-            this.gboxDadosCondena.Size = new System.Drawing.Size(526, 282);
+            this.gboxDadosCondena.Size = new System.Drawing.Size(494, 282);
             this.gboxDadosCondena.TabIndex = 5;
             this.gboxDadosCondena.TabStop = false;
             this.gboxDadosCondena.Text = "Datos de condena";
@@ -339,7 +339,7 @@
             this.cmbTribunalCondena.FormattingEnabled = true;
             this.cmbTribunalCondena.Location = new System.Drawing.Point(10, 123);
             this.cmbTribunalCondena.Name = "cmbTribunalCondena";
-            this.cmbTribunalCondena.Size = new System.Drawing.Size(500, 23);
+            this.cmbTribunalCondena.Size = new System.Drawing.Size(475, 23);
             this.cmbTribunalCondena.TabIndex = 7;
             // 
             // label2
@@ -392,7 +392,7 @@
             this.btnEditarCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEditarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEditarCondena.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnEditarCondena.Location = new System.Drawing.Point(192, 239);
+            this.btnEditarCondena.Location = new System.Drawing.Point(168, 239);
             this.btnEditarCondena.Name = "btnEditarCondena";
             this.btnEditarCondena.Size = new System.Drawing.Size(98, 30);
             this.btnEditarCondena.TabIndex = 14;
@@ -408,7 +408,7 @@
             this.btnGuardarCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardarCondena.ForeColor = System.Drawing.Color.Green;
-            this.btnGuardarCondena.Location = new System.Drawing.Point(301, 239);
+            this.btnGuardarCondena.Location = new System.Drawing.Point(277, 239);
             this.btnGuardarCondena.Name = "btnGuardarCondena";
             this.btnGuardarCondena.Size = new System.Drawing.Size(98, 30);
             this.btnGuardarCondena.TabIndex = 15;
@@ -424,7 +424,7 @@
             this.btnCancelarCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelarCondena.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnCancelarCondena.Location = new System.Drawing.Point(410, 239);
+            this.btnCancelarCondena.Location = new System.Drawing.Point(386, 239);
             this.btnCancelarCondena.Name = "btnCancelarCondena";
             this.btnCancelarCondena.Size = new System.Drawing.Size(98, 30);
             this.btnCancelarCondena.TabIndex = 16;
@@ -439,7 +439,7 @@
             this.btnQuitarDatosCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnQuitarDatosCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnQuitarDatosCondena.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnQuitarDatosCondena.Location = new System.Drawing.Point(107, 84);
+            this.btnQuitarDatosCondena.Location = new System.Drawing.Point(85, 84);
             this.btnQuitarDatosCondena.Name = "btnQuitarDatosCondena";
             this.btnQuitarDatosCondena.Size = new System.Drawing.Size(184, 30);
             this.btnQuitarDatosCondena.TabIndex = 9;
@@ -486,7 +486,7 @@
             this.gboxDatosGenerales.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gboxDatosGenerales.Location = new System.Drawing.Point(7, 50);
             this.gboxDatosGenerales.Name = "gboxDatosGenerales";
-            this.gboxDatosGenerales.Size = new System.Drawing.Size(526, 580);
+            this.gboxDatosGenerales.Size = new System.Drawing.Size(564, 580);
             this.gboxDatosGenerales.TabIndex = 4;
             this.gboxDatosGenerales.TabStop = false;
             this.gboxDatosGenerales.Text = "Datos generales";
@@ -495,7 +495,7 @@
             // 
             this.label20.AutoSize = true;
             this.label20.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label20.Location = new System.Drawing.Point(3, 335);
+            this.label20.Location = new System.Drawing.Point(6, 303);
             this.label20.Name = "label20";
             this.label20.Size = new System.Drawing.Size(119, 15);
             this.label20.TabIndex = 338;
@@ -504,18 +504,19 @@
             // txtDetalleJuzgado
             // 
             this.txtDetalleJuzgado.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtDetalleJuzgado.Enabled = false;
             this.txtDetalleJuzgado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDetalleJuzgado.Location = new System.Drawing.Point(6, 352);
+            this.txtDetalleJuzgado.Location = new System.Drawing.Point(9, 320);
             this.txtDetalleJuzgado.Multiline = true;
             this.txtDetalleJuzgado.Name = "txtDetalleJuzgado";
-            this.txtDetalleJuzgado.Size = new System.Drawing.Size(499, 48);
+            this.txtDetalleJuzgado.Size = new System.Drawing.Size(536, 48);
             this.txtDetalleJuzgado.TabIndex = 337;
             // 
             // label14
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(346, 19);
+            this.label14.Location = new System.Drawing.Point(282, 19);
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(98, 13);
             this.label14.TabIndex = 324;
@@ -526,16 +527,16 @@
             this.txtNumImpugnacion.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtNumImpugnacion.Enabled = false;
             this.txtNumImpugnacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumImpugnacion.Location = new System.Drawing.Point(349, 34);
+            this.txtNumImpugnacion.Location = new System.Drawing.Point(285, 34);
             this.txtNumImpugnacion.Name = "txtNumImpugnacion";
-            this.txtNumImpugnacion.Size = new System.Drawing.Size(155, 21);
+            this.txtNumImpugnacion.Size = new System.Drawing.Size(122, 21);
             this.txtNumImpugnacion.TabIndex = 323;
             // 
             // label15
             // 
             this.label15.AutoSize = true;
             this.label15.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.Location = new System.Drawing.Point(6, 59);
+            this.label15.Location = new System.Drawing.Point(421, 19);
             this.label15.Name = "label15";
             this.label15.Size = new System.Drawing.Size(66, 13);
             this.label15.TabIndex = 322;
@@ -546,16 +547,16 @@
             this.txtNumJuvenil.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtNumJuvenil.Enabled = false;
             this.txtNumJuvenil.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumJuvenil.Location = new System.Drawing.Point(9, 74);
+            this.txtNumJuvenil.Location = new System.Drawing.Point(424, 34);
             this.txtNumJuvenil.Name = "txtNumJuvenil";
-            this.txtNumJuvenil.Size = new System.Drawing.Size(155, 21);
+            this.txtNumJuvenil.Size = new System.Drawing.Size(122, 21);
             this.txtNumJuvenil.TabIndex = 321;
             // 
             // label13
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.Location = new System.Drawing.Point(175, 19);
+            this.label13.Location = new System.Drawing.Point(144, 19);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(38, 13);
             this.label13.TabIndex = 320;
@@ -566,9 +567,9 @@
             this.txtNumJuicio.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtNumJuicio.Enabled = false;
             this.txtNumJuicio.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNumJuicio.Location = new System.Drawing.Point(178, 34);
+            this.txtNumJuicio.Location = new System.Drawing.Point(147, 34);
             this.txtNumJuicio.Name = "txtNumJuicio";
-            this.txtNumJuicio.Size = new System.Drawing.Size(155, 21);
+            this.txtNumJuicio.Size = new System.Drawing.Size(122, 21);
             this.txtNumJuicio.TabIndex = 319;
             // 
             // chkEsCausaPrincipal
@@ -578,7 +579,7 @@
             this.chkEsCausaPrincipal.Enabled = false;
             this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkEsCausaPrincipal.ForeColor = System.Drawing.Color.DarkBlue;
-            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(9, 509);
+            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(9, 475);
             this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
             this.chkEsCausaPrincipal.Size = new System.Drawing.Size(165, 20);
             this.chkEsCausaPrincipal.TabIndex = 316;
@@ -605,16 +606,16 @@
             this.cmbOtroJuzgado.Enabled = false;
             this.cmbOtroJuzgado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbOtroJuzgado.FormattingEnabled = true;
-            this.cmbOtroJuzgado.Location = new System.Drawing.Point(7, 308);
+            this.cmbOtroJuzgado.Location = new System.Drawing.Point(9, 274);
             this.cmbOtroJuzgado.Name = "cmbOtroJuzgado";
-            this.cmbOtroJuzgado.Size = new System.Drawing.Size(500, 23);
+            this.cmbOtroJuzgado.Size = new System.Drawing.Size(536, 23);
             this.cmbOtroJuzgado.TabIndex = 8;
             // 
             // label16
             // 
             this.label16.AutoSize = true;
             this.label16.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.Location = new System.Drawing.Point(4, 293);
+            this.label16.Location = new System.Drawing.Point(7, 259);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(92, 13);
             this.label16.TabIndex = 292;
@@ -624,7 +625,7 @@
             // 
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label17.Location = new System.Drawing.Point(264, 166);
+            this.label17.Location = new System.Drawing.Point(245, 130);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(74, 13);
             this.label17.TabIndex = 291;
@@ -632,19 +633,20 @@
             // 
             // cmbTipoDelito
             // 
+            this.cmbTipoDelito.DropDownWidth = 350;
             this.cmbTipoDelito.Enabled = false;
-            this.cmbTipoDelito.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbTipoDelito.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbTipoDelito.FormattingEnabled = true;
-            this.cmbTipoDelito.Location = new System.Drawing.Point(267, 181);
+            this.cmbTipoDelito.Location = new System.Drawing.Point(248, 145);
             this.cmbTipoDelito.Name = "cmbTipoDelito";
-            this.cmbTipoDelito.Size = new System.Drawing.Size(239, 23);
+            this.cmbTipoDelito.Size = new System.Drawing.Size(297, 21);
             this.cmbTipoDelito.TabIndex = 4;
             // 
             // label18
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label18.Location = new System.Drawing.Point(6, 99);
+            this.label18.Location = new System.Drawing.Point(6, 62);
             this.label18.Name = "label18";
             this.label18.Size = new System.Drawing.Size(43, 13);
             this.label18.TabIndex = 290;
@@ -655,17 +657,17 @@
             this.txtCausa.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtCausa.Enabled = false;
             this.txtCausa.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCausa.Location = new System.Drawing.Point(9, 114);
+            this.txtCausa.Location = new System.Drawing.Point(9, 77);
             this.txtCausa.Multiline = true;
             this.txtCausa.Name = "txtCausa";
-            this.txtCausa.Size = new System.Drawing.Size(499, 48);
+            this.txtCausa.Size = new System.Drawing.Size(536, 48);
             this.txtCausa.TabIndex = 1;
             // 
             // label19
             // 
             this.label19.AutoSize = true;
             this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label19.Location = new System.Drawing.Point(172, 453);
+            this.label19.Location = new System.Drawing.Point(209, 419);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(60, 13);
             this.label19.TabIndex = 289;
@@ -676,7 +678,7 @@
             this.txtAbogado.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtAbogado.Enabled = false;
             this.txtAbogado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtAbogado.Location = new System.Drawing.Point(175, 468);
+            this.txtAbogado.Location = new System.Drawing.Point(212, 434);
             this.txtAbogado.Name = "txtAbogado";
             this.txtAbogado.Size = new System.Drawing.Size(332, 21);
             this.txtAbogado.TabIndex = 12;
@@ -686,16 +688,16 @@
             this.cmbTipoDefensor.Enabled = false;
             this.cmbTipoDefensor.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbTipoDefensor.FormattingEnabled = true;
-            this.cmbTipoDefensor.Location = new System.Drawing.Point(9, 468);
+            this.cmbTipoDefensor.Location = new System.Drawing.Point(9, 434);
             this.cmbTipoDefensor.Name = "cmbTipoDefensor";
-            this.cmbTipoDefensor.Size = new System.Drawing.Size(145, 23);
+            this.cmbTipoDefensor.Size = new System.Drawing.Size(185, 23);
             this.cmbTipoDefensor.TabIndex = 11;
             // 
             // label33
             // 
             this.label33.AutoSize = true;
             this.label33.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label33.Location = new System.Drawing.Point(6, 453);
+            this.label33.Location = new System.Drawing.Point(6, 419);
             this.label33.Name = "label33";
             this.label33.Size = new System.Drawing.Size(66, 13);
             this.label33.TabIndex = 288;
@@ -706,16 +708,16 @@
             this.cmbReincidencia.Enabled = false;
             this.cmbReincidencia.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbReincidencia.FormattingEnabled = true;
-            this.cmbReincidencia.Location = new System.Drawing.Point(9, 426);
+            this.cmbReincidencia.Location = new System.Drawing.Point(9, 390);
             this.cmbReincidencia.Name = "cmbReincidencia";
-            this.cmbReincidencia.Size = new System.Drawing.Size(238, 23);
+            this.cmbReincidencia.Size = new System.Drawing.Size(223, 23);
             this.cmbReincidencia.TabIndex = 9;
             // 
             // label34
             // 
             this.label34.AutoSize = true;
             this.label34.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.Location = new System.Drawing.Point(6, 411);
+            this.label34.Location = new System.Drawing.Point(6, 375);
             this.label34.Name = "label34";
             this.label34.Size = new System.Drawing.Size(83, 13);
             this.label34.TabIndex = 287;
@@ -726,16 +728,16 @@
             this.cmbJuzgado.Enabled = false;
             this.cmbJuzgado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbJuzgado.FormattingEnabled = true;
-            this.cmbJuzgado.Location = new System.Drawing.Point(7, 266);
+            this.cmbJuzgado.Location = new System.Drawing.Point(9, 231);
             this.cmbJuzgado.Name = "cmbJuzgado";
-            this.cmbJuzgado.Size = new System.Drawing.Size(500, 23);
+            this.cmbJuzgado.Size = new System.Drawing.Size(536, 23);
             this.cmbJuzgado.TabIndex = 7;
             // 
             // label35
             // 
             this.label35.AutoSize = true;
             this.label35.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.Location = new System.Drawing.Point(4, 251);
+            this.label35.Location = new System.Drawing.Point(7, 216);
             this.label35.Name = "label35";
             this.label35.Size = new System.Drawing.Size(58, 13);
             this.label35.TabIndex = 286;
@@ -790,7 +792,7 @@
             this.txtExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtExpediente.Location = new System.Drawing.Point(9, 34);
             this.txtExpediente.Name = "txtExpediente";
-            this.txtExpediente.Size = new System.Drawing.Size(155, 21);
+            this.txtExpediente.Size = new System.Drawing.Size(122, 21);
             this.txtExpediente.TabIndex = 3;
             // 
             // cmbJurisdiccion
@@ -798,16 +800,16 @@
             this.cmbJurisdiccion.Enabled = false;
             this.cmbJurisdiccion.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbJurisdiccion.FormattingEnabled = true;
-            this.cmbJurisdiccion.Location = new System.Drawing.Point(267, 223);
+            this.cmbJurisdiccion.Location = new System.Drawing.Point(248, 188);
             this.cmbJurisdiccion.Name = "cmbJurisdiccion";
-            this.cmbJurisdiccion.Size = new System.Drawing.Size(240, 23);
+            this.cmbJurisdiccion.Size = new System.Drawing.Size(297, 23);
             this.cmbJurisdiccion.TabIndex = 6;
             // 
             // label47
             // 
             this.label47.AutoSize = true;
             this.label47.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label47.Location = new System.Drawing.Point(264, 208);
+            this.label47.Location = new System.Drawing.Point(245, 173);
             this.label47.Name = "label47";
             this.label47.Size = new System.Drawing.Size(82, 13);
             this.label47.TabIndex = 284;
@@ -817,7 +819,7 @@
             // 
             this.label48.AutoSize = true;
             this.label48.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label48.Location = new System.Drawing.Point(4, 166);
+            this.label48.Location = new System.Drawing.Point(6, 130);
             this.label48.Name = "label48";
             this.label48.Size = new System.Drawing.Size(118, 13);
             this.label48.TabIndex = 281;
@@ -828,26 +830,26 @@
             this.cmbEstadoProcesal.Enabled = false;
             this.cmbEstadoProcesal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbEstadoProcesal.FormattingEnabled = true;
-            this.cmbEstadoProcesal.Location = new System.Drawing.Point(7, 223);
+            this.cmbEstadoProcesal.Location = new System.Drawing.Point(9, 188);
             this.cmbEstadoProcesal.Name = "cmbEstadoProcesal";
-            this.cmbEstadoProcesal.Size = new System.Drawing.Size(240, 23);
+            this.cmbEstadoProcesal.Size = new System.Drawing.Size(223, 23);
             this.cmbEstadoProcesal.TabIndex = 5;
             // 
             // cmbPrisionReclusion
             // 
             this.cmbPrisionReclusion.Enabled = false;
-            this.cmbPrisionReclusion.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmbPrisionReclusion.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbPrisionReclusion.FormattingEnabled = true;
-            this.cmbPrisionReclusion.Location = new System.Drawing.Point(7, 181);
+            this.cmbPrisionReclusion.Location = new System.Drawing.Point(9, 145);
             this.cmbPrisionReclusion.Name = "cmbPrisionReclusion";
-            this.cmbPrisionReclusion.Size = new System.Drawing.Size(241, 23);
+            this.cmbPrisionReclusion.Size = new System.Drawing.Size(223, 21);
             this.cmbPrisionReclusion.TabIndex = 2;
             // 
             // label49
             // 
             this.label49.AutoSize = true;
             this.label49.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label49.Location = new System.Drawing.Point(4, 208);
+            this.label49.Location = new System.Drawing.Point(6, 173);
             this.label49.Name = "label49";
             this.label49.Size = new System.Drawing.Size(111, 13);
             this.label49.TabIndex = 283;
@@ -939,9 +941,9 @@
             this.gboxQuitarCondena.Controls.Add(this.btnCancelarQuitarCondena);
             this.gboxQuitarCondena.Controls.Add(this.btnQuitarDatosCondena);
             this.gboxQuitarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.gboxQuitarCondena.Location = new System.Drawing.Point(542, 349);
+            this.gboxQuitarCondena.Location = new System.Drawing.Point(577, 349);
             this.gboxQuitarCondena.Name = "gboxQuitarCondena";
-            this.gboxQuitarCondena.Size = new System.Drawing.Size(526, 135);
+            this.gboxQuitarCondena.Size = new System.Drawing.Size(494, 135);
             this.gboxQuitarCondena.TabIndex = 308;
             this.gboxQuitarCondena.TabStop = false;
             this.gboxQuitarCondena.Text = "Quitar condena";
@@ -975,7 +977,7 @@
             this.btnGuardarQuitarCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnGuardarQuitarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGuardarQuitarCondena.ForeColor = System.Drawing.Color.Green;
-            this.btnGuardarQuitarCondena.Location = new System.Drawing.Point(301, 84);
+            this.btnGuardarQuitarCondena.Location = new System.Drawing.Point(279, 84);
             this.btnGuardarQuitarCondena.Name = "btnGuardarQuitarCondena";
             this.btnGuardarQuitarCondena.Size = new System.Drawing.Size(98, 30);
             this.btnGuardarQuitarCondena.TabIndex = 11;
@@ -991,7 +993,7 @@
             this.btnCancelarQuitarCondena.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancelarQuitarCondena.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCancelarQuitarCondena.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnCancelarQuitarCondena.Location = new System.Drawing.Point(410, 84);
+            this.btnCancelarQuitarCondena.Location = new System.Drawing.Point(388, 84);
             this.btnCancelarQuitarCondena.Name = "btnCancelarQuitarCondena";
             this.btnCancelarQuitarCondena.Size = new System.Drawing.Size(98, 30);
             this.btnCancelarQuitarCondena.TabIndex = 12;
@@ -1006,7 +1008,7 @@
             this.btnCerrar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCerrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCerrar.ForeColor = System.Drawing.Color.Red;
-            this.btnCerrar.Location = new System.Drawing.Point(970, 508);
+            this.btnCerrar.Location = new System.Drawing.Point(974, 591);
             this.btnCerrar.Name = "btnCerrar";
             this.btnCerrar.Size = new System.Drawing.Size(98, 30);
             this.btnCerrar.TabIndex = 309;
@@ -1019,7 +1021,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1094, 641);
+            this.ClientSize = new System.Drawing.Size(1084, 641);
             this.ControlBox = false;
             this.Controls.Add(this.btnCerrar);
             this.Controls.Add(this.gboxQuitarCondena);

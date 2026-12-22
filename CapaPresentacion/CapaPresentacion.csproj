@@ -139,6 +139,12 @@
     <Compile Include="FormDomiclioEditar.Designer.cs">
       <DependentUpon>FormDomiclioEditar.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormExpedienteNuevo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormExpedienteNuevo.Designer.cs">
+      <DependentUpon>FormExpedienteNuevo.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormHistorialProcesalAdministrar.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -260,6 +266,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormDomiclioEditar.resx">
       <DependentUpon>FormDomiclioEditar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormExpedienteNuevo.resx">
+      <DependentUpon>FormExpedienteNuevo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormHistorialProcesalAdministrar.resx">
       <DependentUpon>FormHistorialProcesalAdministrar.cs</DependentUpon>

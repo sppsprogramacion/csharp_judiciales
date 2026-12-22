@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormInternoAdministrar));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.tabInterno = new System.Windows.Forms.TabControl();
             this.tabDatosPrincipales = new System.Windows.Forms.TabPage();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
@@ -311,6 +311,11 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
+            this.tabExpedientesEjecucion = new System.Windows.Forms.TabPage();
+            this.groupBox10 = new System.Windows.Forms.GroupBox();
+            this.dtgExpediente = new System.Windows.Forms.DataGridView();
+            this.btnNuevoExpediente = new System.Windows.Forms.Button();
+            this.btnVerExpedientes = new System.Windows.Forms.Button();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -347,12 +352,16 @@
             this.gboxDomicilios.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).BeginInit();
             this.gboxDomicilio.SuspendLayout();
+            this.tabExpedientesEjecucion.SuspendLayout();
+            this.groupBox10.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).BeginInit();
             this.SuspendLayout();
             // 
             // tabInterno
             // 
             this.tabInterno.Controls.Add(this.tabDatosPrincipales);
             this.tabInterno.Controls.Add(this.tabDatosIngreso);
+            this.tabInterno.Controls.Add(this.tabExpedientesEjecucion);
             this.tabInterno.Controls.Add(this.tabHistorialProcesal);
             this.tabInterno.Controls.Add(this.tabProgresividad);
             this.tabInterno.Controls.Add(this.tabTraslados);
@@ -2062,10 +2071,10 @@
             this.dtgHistorialProcesal.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgHistorialProcesal.Location = new System.Drawing.Point(12, 68);
             this.dtgHistorialProcesal.Name = "dtgHistorialProcesal";
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
-            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
+            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle2;
             this.dtgHistorialProcesal.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgHistorialProcesal.Size = new System.Drawing.Size(1033, 579);
             this.dtgHistorialProcesal.TabIndex = 63;
@@ -3673,6 +3682,67 @@
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
             // 
+            // tabExpedientesEjecucion
+            // 
+            this.tabExpedientesEjecucion.Controls.Add(this.btnNuevoExpediente);
+            this.tabExpedientesEjecucion.Controls.Add(this.btnVerExpedientes);
+            this.tabExpedientesEjecucion.Controls.Add(this.groupBox10);
+            this.tabExpedientesEjecucion.Location = new System.Drawing.Point(4, 25);
+            this.tabExpedientesEjecucion.Name = "tabExpedientesEjecucion";
+            this.tabExpedientesEjecucion.Padding = new System.Windows.Forms.Padding(3);
+            this.tabExpedientesEjecucion.Size = new System.Drawing.Size(1067, 693);
+            this.tabExpedientesEjecucion.TabIndex = 10;
+            this.tabExpedientesEjecucion.Text = "Expedientes Ejecucion";
+            this.tabExpedientesEjecucion.UseVisualStyleBackColor = true;
+            // 
+            // groupBox10
+            // 
+            this.groupBox10.Controls.Add(this.dtgExpediente);
+            this.groupBox10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox10.Location = new System.Drawing.Point(8, 46);
+            this.groupBox10.Name = "groupBox10";
+            this.groupBox10.Size = new System.Drawing.Size(1051, 144);
+            this.groupBox10.TabIndex = 240;
+            this.groupBox10.TabStop = false;
+            this.groupBox10.Text = "EXPEDIENTES";
+            // 
+            // dtgExpediente
+            // 
+            this.dtgExpediente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dtgExpediente.Location = new System.Drawing.Point(6, 22);
+            this.dtgExpediente.Name = "dtgExpediente";
+            this.dtgExpediente.Size = new System.Drawing.Size(1036, 115);
+            this.dtgExpediente.TabIndex = 2;
+            // 
+            // btnNuevoExpediente
+            // 
+            this.btnNuevoExpediente.BackColor = System.Drawing.Color.White;
+            this.btnNuevoExpediente.FlatAppearance.BorderColor = System.Drawing.Color.DarkCyan;
+            this.btnNuevoExpediente.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNuevoExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNuevoExpediente.ForeColor = System.Drawing.Color.DarkCyan;
+            this.btnNuevoExpediente.Location = new System.Drawing.Point(160, 10);
+            this.btnNuevoExpediente.Name = "btnNuevoExpediente";
+            this.btnNuevoExpediente.Size = new System.Drawing.Size(140, 30);
+            this.btnNuevoExpediente.TabIndex = 242;
+            this.btnNuevoExpediente.Text = "Nuevo Expediente";
+            this.btnNuevoExpediente.UseVisualStyleBackColor = false;
+            // 
+            // btnVerExpedientes
+            // 
+            this.btnVerExpedientes.BackColor = System.Drawing.Color.White;
+            this.btnVerExpedientes.FlatAppearance.BorderColor = System.Drawing.Color.RoyalBlue;
+            this.btnVerExpedientes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnVerExpedientes.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVerExpedientes.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btnVerExpedientes.Location = new System.Drawing.Point(14, 9);
+            this.btnVerExpedientes.Name = "btnVerExpedientes";
+            this.btnVerExpedientes.Size = new System.Drawing.Size(137, 30);
+            this.btnVerExpedientes.TabIndex = 241;
+            this.btnVerExpedientes.Text = "Ver expedientes";
+            this.btnVerExpedientes.UseVisualStyleBackColor = false;
+            this.btnVerExpedientes.Click += new System.EventHandler(this.btnVerExpedientes_Click);
+            // 
             // FormInternoAdministrar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -3739,6 +3809,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).EndInit();
             this.gboxDomicilio.ResumeLayout(false);
             this.gboxDomicilio.PerformLayout();
+            this.tabExpedientesEjecucion.ResumeLayout(false);
+            this.groupBox10.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -4025,5 +4098,10 @@
         private System.Windows.Forms.Label label97;
         private System.Windows.Forms.Label label99;
         private System.Windows.Forms.TextBox txtExpedienteEje;
+        private System.Windows.Forms.TabPage tabExpedientesEjecucion;
+        private System.Windows.Forms.GroupBox groupBox10;
+        private System.Windows.Forms.DataGridView dtgExpediente;
+        private System.Windows.Forms.Button btnNuevoExpediente;
+        private System.Windows.Forms.Button btnVerExpedientes;
     }
 }

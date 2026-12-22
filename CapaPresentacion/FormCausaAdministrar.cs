@@ -1,5 +1,6 @@
 ﻿using CapaDatos;
 using CapaNegocio;
+using CapaPresentacion.FuncionesGenerales;
 using CapaPresentacion.Validaciones.CausaAdministrar.Datos;
 using CapaPresentacion.Validaciones.CausaAdministrar.Validacon;
 using CapaPresentacion.Validaciones.CausaNueva.Datos;
@@ -36,6 +37,9 @@ namespace CapaPresentacion
 
         private async void FormCausaAdministrar_Load(object sender, EventArgs e)
         {
+            //// Ajustar el tamaño del formulario            
+            FormularioAyudas.AjustarFormulario(this);
+
             NCausa nCausa = new NCausa();
 
             //BUSCAR CAUSA CON EL ID DEL FORMULARIO DE BUSQUEDA (formVisitas)
@@ -96,6 +100,7 @@ namespace CapaPresentacion
                 cmbJurisdiccion = cmbJurisdiccion.SelectedValue?.ToString() ?? string.Empty,
                 cmbJuzgado = cmbJuzgado.SelectedValue?.ToString() ?? string.Empty,
                 cmbOtroJuzgado = cmbOtroJuzgado.SelectedValue?.ToString() ?? string.Empty,
+                txtDetalleJuzgado = txtDetalleJuzgado.Text.Trim(),
                 cmbReincidencia = cmbReincidencia.SelectedValue?.ToString() ?? string.Empty,
                 cmbTipoDefensor = cmbTipoDefensor.SelectedValue?.ToString() ?? string.Empty,
                 txtAbogado = txtAbogado.Text
@@ -130,6 +135,7 @@ namespace CapaPresentacion
                 jurisdiccion_id = cmbJurisdiccion.SelectedValue.ToString(),
                 juzgado_id = cmbJuzgado.SelectedValue.ToString(),
                 otro_juzgado_id = cmbOtroJuzgado.SelectedValue.ToString(),
+                detalle_juzgado = txtDetalleJuzgado.Text.Trim(),
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
                 abogado = txtAbogado.Text,
@@ -435,7 +441,8 @@ namespace CapaPresentacion
             cmbEstadoProcesal.Text = this.dCausaGlobal.estado_procesal.estado_procesal;
             cmbJurisdiccion.Text = this.dCausaGlobal.jurisdiccion.jurisdiccion;
             cmbJuzgado.Text = this.dCausaGlobal.juzgado.juzgado;
-            cmbOtroJuzgado.Text = this.dCausaGlobal.juzgado.juzgado;
+            cmbOtroJuzgado.Text = this.dCausaGlobal.otro_juzgado.juzgado;
+            txtDetalleJuzgado.Text = this.dCausaGlobal.detalle_juzgado;
             cmbReincidencia.Text = this.dCausaGlobal.reincidencia.reincidencia;
             cmbTipoDefensor.Text = this.dCausaGlobal.tipo_defensor.tipo_defensor;
             txtAbogado.Text = this.dCausaGlobal.abogado;
@@ -525,6 +532,7 @@ namespace CapaPresentacion
             cmbJurisdiccion.Enabled = valor;
             cmbJuzgado.Enabled = valor;
             cmbOtroJuzgado.Enabled = valor;
+            txtDetalleJuzgado.Enabled = valor;
             cmbReincidencia.Enabled = valor;
             cmbTipoDefensor.Enabled = valor;
             txtAbogado.Enabled = valor;

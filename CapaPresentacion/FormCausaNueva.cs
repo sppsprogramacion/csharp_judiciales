@@ -1,5 +1,6 @@
 ﻿using CapaDatos;
 using CapaNegocio;
+using CapaPresentacion.FuncionesGenerales;
 using CapaPresentacion.Validaciones.CausaNueva.Datos;
 using CapaPresentacion.Validaciones.CausaNueva.Validacion;
 using CapaPresentacion.Validaciones.NuevoInterno.Datos;
@@ -35,6 +36,9 @@ namespace CapaPresentacion
 
         private async void FormCausaNueva_Load(object sender, EventArgs e)
         {
+            //// Ajustar el tamaño del formulario            
+            FormularioAyudas.AjustarFormulario(this);
+
             txtIdIngreso.Text = this.idIngresoGlobal.ToString();
             groupNueva.Enabled = false;
 
@@ -109,15 +113,16 @@ namespace CapaPresentacion
             {
                 txtCausa = txtCausa.Text.Trim(),
                 cmbPrisionReclusion = cmbPrisionReclusion.SelectedValue?.ToString() ?? string.Empty,
-                txtExpediente = txtExpediente.Text,
-                txtNumJuicio = txtNumJuicio.Text,
-                txtNumImpugnacion = txtNumImpugnacion.Text,
-                txtNumJuvenil = txtNumJuvenil.Text,
+                txtExpediente = txtExpediente.Text.Trim(),
+                txtNumJuicio = txtNumJuicio.Text.Trim(),
+                txtNumImpugnacion = txtNumImpugnacion.Text.Trim(),
+                txtNumJuvenil = txtNumJuvenil.Text.Trim(),
                 cmbTipoDelito = cmbTipoDelito.SelectedValue?.ToString() ?? string.Empty,
                 cmbEstadoProcesal = cmbEstadoProcesal.SelectedValue?.ToString() ?? string.Empty,
                 cmbJurisdiccion = cmbJurisdiccion.SelectedValue?.ToString() ?? string.Empty,
                 cmbJuzgado = cmbJuzgado.SelectedValue?.ToString() ?? string.Empty,
                 cmbOtroJuzgado = cmbOtroJuzgado.SelectedValue?.ToString() ?? string.Empty,
+                txtDetalleJuzgado = txtDetalleJuzgado.Text.Trim(),
                 cmbReincidencia = cmbReincidencia.SelectedValue?.ToString() ?? string.Empty,
                 cmbTipoDefensor = cmbTipoDefensor.SelectedValue?.ToString() ?? string.Empty,
                 txtAbogado = txtAbogado.Text
@@ -152,6 +157,7 @@ namespace CapaPresentacion
                 jurisdiccion_id = cmbJurisdiccion.SelectedValue.ToString(),
                 juzgado_id = cmbJuzgado.SelectedValue.ToString(),
                 otro_juzgado_id = cmbOtroJuzgado.SelectedValue.ToString(),
+                detalle_juzgado = txtDetalleJuzgado.Text.Trim(),
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
                 abogado = txtAbogado.Text,

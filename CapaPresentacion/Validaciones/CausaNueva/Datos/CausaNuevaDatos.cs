@@ -20,6 +20,7 @@ namespace CapaPresentacion.Validaciones.CausaNueva.Datos
         public string cmbJurisdiccion { get; set; }
         public string cmbJuzgado { get; set; }
         public string cmbOtroJuzgado { get; set; }
+        public string txtDetalleJuzgado { get; set; }
         public string cmbReincidencia { get; set; }
         public DateTime dtpFechaUltimaDetencion { get; set; }
         public string cmbTipoDefensor { get; set; }
