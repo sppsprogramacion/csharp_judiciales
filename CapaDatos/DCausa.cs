@@ -15,6 +15,9 @@ namespace CapaDatos
         public string prision_reclusion_id { get; set; }
         public DPrisionReclusion prision_reclusion { get; set; }
         public string expediente { get; set; }
+        public string numero_juicio { get; set; }
+        public string numero_impugnacion { get; set; }
+        public string numero_juvenil { get; set; }
         public int tipo_delito_id { get; set; }
         public DTipoDelito tipo_delito { get; set; }
         public string estado_procesal_id { get; set; }
@@ -25,9 +28,10 @@ namespace CapaDatos
         public DJuzgado juzgado { get; set; }
         public string otro_juzgado_id { get; set; }
         public DJuzgado otro_juzgado { get; set; }
+        public string detalle_juzgado { get; set; }
         public string reincidencia_id { get; set; }
         public DReincidencia reincidencia { get; set; }
-        public DateTime fecha_ultima_detencion { get; set; }
+        public DateTime? fecha_ultima_detencion { get; set; }
         public bool tiene_computo { get; set; }
         public DateTime? fecha_condena { get; set; }
         public int pena_anios { get; set; }
@@ -46,8 +50,11 @@ namespace CapaDatos
         public string abogado { get; set; }
         public bool vigente { get; set; }
         public bool es_principal { get; set; }
+        
         public DateTime fecha_carga { get; set; }
         public bool eliminado { get; set; }
+        public int? expediente_ejecucion_id { get; set; }
+        public DExpedienteEjecucion expediente_ejecucion { get; set; }
         public int organismo_carga_id { get; set; }
         public DOrganismo organismo_carga { get; set; }
         public int usuario_carga_id { get; set; }

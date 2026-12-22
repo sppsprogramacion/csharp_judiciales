@@ -107,9 +107,12 @@ namespace CapaPresentacion
             //validacion de formulario
             var datosformulario = new CausaNuevaDatos
             {
-                txtCausa = txtCausa.Text,
+                txtCausa = txtCausa.Text.Trim(),
                 cmbPrisionReclusion = cmbPrisionReclusion.SelectedValue?.ToString() ?? string.Empty,
                 txtExpediente = txtExpediente.Text,
+                txtNumJuicio = txtNumJuicio.Text,
+                txtNumImpugnacion = txtNumImpugnacion.Text,
+                txtNumJuvenil = txtNumJuvenil.Text,
                 cmbTipoDelito = cmbTipoDelito.SelectedValue?.ToString() ?? string.Empty,
                 cmbEstadoProcesal = cmbEstadoProcesal.SelectedValue?.ToString() ?? string.Empty,
                 cmbJurisdiccion = cmbJurisdiccion.SelectedValue?.ToString() ?? string.Empty,
@@ -140,14 +143,16 @@ namespace CapaPresentacion
                 ingreso_interno_id = Convert.ToInt32(txtIdIngreso.Text),
                 causa = txtCausa.Text,
                 prision_reclusion_id = cmbPrisionReclusion.SelectedValue.ToString(),
-                expediente = txtExpediente.Text,
+                expediente = txtExpediente.Text.Trim(),
+                numero_juicio = txtNumJuicio.Text.Trim(),
+                numero_impugnacion = txtNumImpugnacion.Text.Trim(),
+                numero_juvenil = txtNumJuvenil.Text.Trim(),
                 tipo_delito_id = Convert.ToInt32(cmbTipoDelito.SelectedValue.ToString()),
                 estado_procesal_id = cmbEstadoProcesal.SelectedValue.ToString(),
                 jurisdiccion_id = cmbJurisdiccion.SelectedValue.ToString(),
                 juzgado_id = cmbJuzgado.SelectedValue.ToString(),
                 otro_juzgado_id = cmbOtroJuzgado.SelectedValue.ToString(),
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
-                fecha_ultima_detencion = dtpFechaUltimaDetencion.Value,
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
                 abogado = txtAbogado.Text,
                 es_principal = chkEsCausaPrincipal.Checked

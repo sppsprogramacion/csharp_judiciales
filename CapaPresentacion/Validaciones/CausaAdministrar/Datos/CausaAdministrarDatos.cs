@@ -12,13 +12,15 @@ namespace CapaPresentacion.Validaciones.CausaAdministrar.Datos
         public string txtCausa { get; set; }
         public string cmbPrisionReclusion { get; set; }
         public string txtExpediente { get; set; }
+        public string txtNumJuicio { get; set; }
+        public string txtNumImpugnacion { get; set; }
+        public string txtNumJuvenil { get; set; }
         public string cmbTipoDelito { get; set; }
         public string cmbEstadoProcesal { get; set; }
         public string cmbJurisdiccion { get; set; }
         public string cmbJuzgado { get; set; }
         public string cmbOtroJuzgado { get; set; }
         public string cmbReincidencia { get; set; }
-        public DateTime dtpFechaUltimaDetencion { get; set; }
         public string cmbTipoDefensor { get; set; }
         public string txtAbogado { get; set; }
 

@@ -23,8 +23,16 @@ namespace CapaPresentacion.Validaciones.CausaAdministrar.Validacon
                 .NotEmpty().WithMessage("Debe ingresar un valor para prision/reclusio.");
             RuleFor(x => x.txtExpediente)
                 .Cascade(CascadeMode.Stop)
-                .NotEmpty().WithMessage("El numero de causa es obligatorio.")
-                .Length(1, 50).WithMessage("El numero de causa debe tener maximo 50 caracteres.");
+                .MaximumLength(50).WithMessage("numero gar debe tener maximo 50 caracteres.");
+            RuleFor(x => x.txtNumJuicio)
+                .Cascade(CascadeMode.Stop)
+                .MaximumLength(50).WithMessage("numero juicio debe tener maximo 50 caracteres.");
+            RuleFor(x => x.txtNumImpugnacion)
+                .Cascade(CascadeMode.Stop)
+                .MaximumLength(50).WithMessage("numero impugnacion debe tener maximo 50 caracteres.");
+            RuleFor(x => x.txtNumJuvenil)
+                .Cascade(CascadeMode.Stop)
+                .MaximumLength(50).WithMessage("numero juvenil debe tener maximo 50 caracteres.");
             RuleFor(x => x.cmbTipoDelito)
                 .Cascade(CascadeMode.Stop)
                 .NotNull().WithMessage("Debe ingresar un valor para tipo delito.")

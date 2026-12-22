@@ -88,6 +88,9 @@ namespace CapaPresentacion
                 txtCausa = txtCausa.Text,
                 cmbPrisionReclusion = cmbPrisionReclusion.SelectedValue?.ToString() ?? string.Empty,
                 txtExpediente = txtExpediente.Text,
+                txtNumJuicio = txtNumJuicio.Text,
+                txtNumImpugnacion = txtNumImpugnacion.Text,
+                txtNumJuvenil = txtNumJuvenil.Text,
                 cmbTipoDelito = cmbTipoDelito.SelectedValue?.ToString() ?? string.Empty,
                 cmbEstadoProcesal = cmbEstadoProcesal.SelectedValue?.ToString() ?? string.Empty,
                 cmbJurisdiccion = cmbJurisdiccion.SelectedValue?.ToString() ?? string.Empty,
@@ -118,14 +121,16 @@ namespace CapaPresentacion
             {
                 causa = txtCausa.Text,
                 prision_reclusion_id = cmbPrisionReclusion.SelectedValue.ToString(),
-                expediente = txtExpediente.Text,
+                expediente = txtExpediente.Text.Trim(),
+                numero_juicio = txtNumJuicio.Text.Trim(),
+                numero_impugnacion = txtNumImpugnacion.Text.Trim(),
+                numero_juvenil = txtNumJuvenil.Text.Trim(),
                 tipo_delito_id = Convert.ToInt32(cmbTipoDelito.SelectedValue.ToString()),
                 estado_procesal_id = cmbEstadoProcesal.SelectedValue.ToString(),
                 jurisdiccion_id = cmbJurisdiccion.SelectedValue.ToString(),
                 juzgado_id = cmbJuzgado.SelectedValue.ToString(),
                 otro_juzgado_id = cmbOtroJuzgado.SelectedValue.ToString(),
                 reincidencia_id = cmbReincidencia.SelectedValue.ToString(),
-                fecha_ultima_detencion = dtpFechaUltimaDetencion.Value,
                 tipo_defensor_id = Convert.ToInt32(cmbTipoDefensor.SelectedValue.ToString()),
                 abogado = txtAbogado.Text,
                 es_principal = chkEsCausaPrincipal.Checked
@@ -422,7 +427,10 @@ namespace CapaPresentacion
             //datos generales
             txtCausa.Text = this.dCausaGlobal.causa;
             cmbPrisionReclusion.Text = this.dCausaGlobal.prision_reclusion.prision_reclusion;
-            txtExpediente.Text = this.dCausaGlobal.expediente.ToString();
+            txtExpediente.Text = this.dCausaGlobal.expediente;
+            txtNumJuicio.Text = this.dCausaGlobal.numero_juicio;
+            txtNumImpugnacion.Text = this.dCausaGlobal.numero_impugnacion;
+            txtNumJuvenil.Text = this.dCausaGlobal.numero_juvenil;
             cmbTipoDelito.Text = this.dCausaGlobal.tipo_delito.tipo_delito;
             cmbEstadoProcesal.Text = this.dCausaGlobal.estado_procesal.estado_procesal;
             cmbJurisdiccion.Text = this.dCausaGlobal.jurisdiccion.jurisdiccion;
@@ -430,7 +438,6 @@ namespace CapaPresentacion
             cmbOtroJuzgado.Text = this.dCausaGlobal.juzgado.juzgado;
             cmbReincidencia.Text = this.dCausaGlobal.reincidencia.reincidencia;
             cmbTipoDefensor.Text = this.dCausaGlobal.tipo_defensor.tipo_defensor;
-            dtpFechaUltimaDetencion.Text = this.dCausaGlobal.fecha_ultima_detencion.ToShortDateString();
             txtAbogado.Text = this.dCausaGlobal.abogado;
             chkEsCausaPrincipal.Checked = this.dCausaGlobal.es_principal;
 
@@ -452,7 +459,7 @@ namespace CapaPresentacion
             else
             {
                 dtpFechaUltimaDetCondena.Format = DateTimePickerFormat.Short;
-                dtpFechaUltimaDetCondena.Text = this.dCausaGlobal.fecha_ultima_detencion.ToShortDateString();
+                dtpFechaUltimaDetCondena.Text = this.dCausaGlobal.fecha_ultima_detencion?.ToShortDateString();
             }
 
             if (this.dCausaGlobal.fecha_condena == null)
@@ -510,13 +517,15 @@ namespace CapaPresentacion
             txtCausa.Enabled = valor;
             cmbPrisionReclusion.Enabled = valor;
             txtExpediente.Enabled = valor;
+            txtNumJuicio.Enabled = valor;
+            txtNumImpugnacion.Enabled = valor;
+            txtNumJuvenil.Enabled = valor;
             cmbTipoDelito.Enabled = valor;
             cmbEstadoProcesal.Enabled = valor;
             cmbJurisdiccion.Enabled = valor;
             cmbJuzgado.Enabled = valor;
             cmbOtroJuzgado.Enabled = valor;
             cmbReincidencia.Enabled = valor;
-            dtpFechaUltimaDetencion.Enabled = valor;
             cmbTipoDefensor.Enabled = valor;
             txtAbogado.Enabled = valor;
             chkEsCausaPrincipal.Enabled = valor;

@@ -48,6 +48,7 @@
     <Compile Include="DConducta.cs" />
     <Compile Include="DConteoIngresos.cs" />
     <Compile Include="DDomicilioInterno.cs" />
+    <Compile Include="DExpedienteEjecucion.cs" />
     <Compile Include="DFase.cs" />
     <Compile Include="DHistorialProcesal.cs" />
     <Compile Include="DJuzgado.cs" />
