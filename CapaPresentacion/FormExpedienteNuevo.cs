@@ -13,9 +13,13 @@ namespace CapaPresentacion
 {
     public partial class FormExpedienteNuevo : Form
     {
-        public FormExpedienteNuevo()
+        public int idIngresoGlobal = 0;
+        public FormExpedienteNuevo(int idIngreso)
         {
             InitializeComponent();
+
+            idIngresoGlobal = idIngreso;
+
         }
 
         private void FormExpedienteNuevo_Load(object sender, EventArgs e)

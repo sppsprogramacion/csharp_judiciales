@@ -2539,6 +2539,32 @@ namespace CapaPresentacion
         {
 
         }
+
+        private void btnNuevoExpediente_Click(object sender, EventArgs e)
+        {
+            if (txtIdIngresoVer.Text == null || txtIdIngresoVer.Text == "")
+            {
+                MessageBox.Show("El interno no tiene un ingreso valido", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            using (FormExpedienteNuevo formExpedienteNuevo = new FormExpedienteNuevo(Convert.ToInt32(txtIdIngresoVer.Text)))
+            {
+                // Aquí se abre el FormularioB
+                if (formExpedienteNuevo.ShowDialog() == DialogResult.OK)
+                {
+                    // Recién después de cerrar FormularioB, puedo leer el dato
+                    bool isExpedienteCreado = formExpedienteNuevo.isExpedienteCreado;
+                    if (isExpedienteCreado)
+                    {
+
+                        tabInterno.Enabled = false;
+                        this.CargarDataGridCausas();
+                        tabInterno.Enabled = true;
+                    }
+                }
+            }
+        }
         #endregion DOMICILIOS
         //FIN REGION DOMICILIOS.......................................................
         //........................................................................

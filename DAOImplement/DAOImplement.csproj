@@ -50,6 +50,7 @@
     <Compile Include="DomicilioInternoDaoImpl.cs" />
     <Compile Include="EstadoCivilDaoImpl.cs" />
     <Compile Include="AuthDaoImpl.cs" />
+    <Compile Include="ExpedienteEjecucionDAOImplement.cs" />
     <Compile Include="HistorialProcesalDaoImplement.cs" />
     <Compile Include="IngresoInternoDaoImplement.cs" />
     <Compile Include="InternoDaoImplement.cs" />

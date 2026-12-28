@@ -171,6 +171,11 @@
             this.label46 = new System.Windows.Forms.Label();
             this.dtpFechaAlojamiento = new System.Windows.Forms.DateTimePicker();
             this.label77 = new System.Windows.Forms.Label();
+            this.tabExpedientesEjecucion = new System.Windows.Forms.TabPage();
+            this.btnNuevoExpediente = new System.Windows.Forms.Button();
+            this.btnVerExpedientes = new System.Windows.Forms.Button();
+            this.groupBox10 = new System.Windows.Forms.GroupBox();
+            this.dtgExpediente = new System.Windows.Forms.DataGridView();
             this.tabHistorialProcesal = new System.Windows.Forms.TabPage();
             this.btnVerHistorial = new System.Windows.Forms.Button();
             this.groupBox8 = new System.Windows.Forms.GroupBox();
@@ -311,11 +316,8 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
-            this.tabExpedientesEjecucion = new System.Windows.Forms.TabPage();
-            this.groupBox10 = new System.Windows.Forms.GroupBox();
-            this.dtgExpediente = new System.Windows.Forms.DataGridView();
-            this.btnNuevoExpediente = new System.Windows.Forms.Button();
-            this.btnVerExpedientes = new System.Windows.Forms.Button();
+            this.groupBox11 = new System.Windows.Forms.GroupBox();
+            this.dtgCausasExpediente = new System.Windows.Forms.DataGridView();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -333,6 +335,9 @@
             this.groupBox4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgvUnificaciones)).BeginInit();
             this.groupBox2.SuspendLayout();
+            this.tabExpedientesEjecucion.SuspendLayout();
+            this.groupBox10.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).BeginInit();
             this.tabHistorialProcesal.SuspendLayout();
             this.groupBox8.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgHistorialProcesal)).BeginInit();
@@ -352,9 +357,8 @@
             this.gboxDomicilios.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).BeginInit();
             this.gboxDomicilio.SuspendLayout();
-            this.tabExpedientesEjecucion.SuspendLayout();
-            this.groupBox10.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).BeginInit();
+            this.groupBox11.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dtgCausasExpediente)).BeginInit();
             this.SuspendLayout();
             // 
             // tabInterno
@@ -2015,6 +2019,69 @@
             this.label77.Size = new System.Drawing.Size(120, 13);
             this.label77.TabIndex = 212;
             this.label77.Text = "FECHA ALOJAMIENTO";
+            // 
+            // tabExpedientesEjecucion
+            // 
+            this.tabExpedientesEjecucion.Controls.Add(this.groupBox11);
+            this.tabExpedientesEjecucion.Controls.Add(this.btnNuevoExpediente);
+            this.tabExpedientesEjecucion.Controls.Add(this.btnVerExpedientes);
+            this.tabExpedientesEjecucion.Controls.Add(this.groupBox10);
+            this.tabExpedientesEjecucion.Location = new System.Drawing.Point(4, 25);
+            this.tabExpedientesEjecucion.Name = "tabExpedientesEjecucion";
+            this.tabExpedientesEjecucion.Padding = new System.Windows.Forms.Padding(3);
+            this.tabExpedientesEjecucion.Size = new System.Drawing.Size(1067, 693);
+            this.tabExpedientesEjecucion.TabIndex = 10;
+            this.tabExpedientesEjecucion.Text = "Expedientes Ejecucion";
+            this.tabExpedientesEjecucion.UseVisualStyleBackColor = true;
+            // 
+            // btnNuevoExpediente
+            // 
+            this.btnNuevoExpediente.BackColor = System.Drawing.Color.White;
+            this.btnNuevoExpediente.FlatAppearance.BorderColor = System.Drawing.Color.DarkCyan;
+            this.btnNuevoExpediente.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnNuevoExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnNuevoExpediente.ForeColor = System.Drawing.Color.DarkCyan;
+            this.btnNuevoExpediente.Location = new System.Drawing.Point(160, 10);
+            this.btnNuevoExpediente.Name = "btnNuevoExpediente";
+            this.btnNuevoExpediente.Size = new System.Drawing.Size(140, 30);
+            this.btnNuevoExpediente.TabIndex = 242;
+            this.btnNuevoExpediente.Text = "Nuevo Expediente";
+            this.btnNuevoExpediente.UseVisualStyleBackColor = false;
+            this.btnNuevoExpediente.Click += new System.EventHandler(this.btnNuevoExpediente_Click);
+            // 
+            // btnVerExpedientes
+            // 
+            this.btnVerExpedientes.BackColor = System.Drawing.Color.White;
+            this.btnVerExpedientes.FlatAppearance.BorderColor = System.Drawing.Color.RoyalBlue;
+            this.btnVerExpedientes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnVerExpedientes.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVerExpedientes.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btnVerExpedientes.Location = new System.Drawing.Point(14, 9);
+            this.btnVerExpedientes.Name = "btnVerExpedientes";
+            this.btnVerExpedientes.Size = new System.Drawing.Size(137, 30);
+            this.btnVerExpedientes.TabIndex = 241;
+            this.btnVerExpedientes.Text = "Ver expedientes";
+            this.btnVerExpedientes.UseVisualStyleBackColor = false;
+            this.btnVerExpedientes.Click += new System.EventHandler(this.btnVerExpedientes_Click);
+            // 
+            // groupBox10
+            // 
+            this.groupBox10.Controls.Add(this.dtgExpediente);
+            this.groupBox10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox10.Location = new System.Drawing.Point(8, 46);
+            this.groupBox10.Name = "groupBox10";
+            this.groupBox10.Size = new System.Drawing.Size(1051, 144);
+            this.groupBox10.TabIndex = 240;
+            this.groupBox10.TabStop = false;
+            this.groupBox10.Text = "EXPEDIENTES";
+            // 
+            // dtgExpediente
+            // 
+            this.dtgExpediente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dtgExpediente.Location = new System.Drawing.Point(6, 22);
+            this.dtgExpediente.Name = "dtgExpediente";
+            this.dtgExpediente.Size = new System.Drawing.Size(1036, 115);
+            this.dtgExpediente.TabIndex = 2;
             // 
             // tabHistorialProcesal
             // 
@@ -3682,66 +3749,24 @@
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
             // 
-            // tabExpedientesEjecucion
+            // groupBox11
             // 
-            this.tabExpedientesEjecucion.Controls.Add(this.btnNuevoExpediente);
-            this.tabExpedientesEjecucion.Controls.Add(this.btnVerExpedientes);
-            this.tabExpedientesEjecucion.Controls.Add(this.groupBox10);
-            this.tabExpedientesEjecucion.Location = new System.Drawing.Point(4, 25);
-            this.tabExpedientesEjecucion.Name = "tabExpedientesEjecucion";
-            this.tabExpedientesEjecucion.Padding = new System.Windows.Forms.Padding(3);
-            this.tabExpedientesEjecucion.Size = new System.Drawing.Size(1067, 693);
-            this.tabExpedientesEjecucion.TabIndex = 10;
-            this.tabExpedientesEjecucion.Text = "Expedientes Ejecucion";
-            this.tabExpedientesEjecucion.UseVisualStyleBackColor = true;
+            this.groupBox11.Controls.Add(this.dtgCausasExpediente);
+            this.groupBox11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox11.Location = new System.Drawing.Point(14, 433);
+            this.groupBox11.Name = "groupBox11";
+            this.groupBox11.Size = new System.Drawing.Size(1051, 244);
+            this.groupBox11.TabIndex = 241;
+            this.groupBox11.TabStop = false;
+            this.groupBox11.Text = "CAUSAS";
             // 
-            // groupBox10
+            // dtgCausasExpediente
             // 
-            this.groupBox10.Controls.Add(this.dtgExpediente);
-            this.groupBox10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox10.Location = new System.Drawing.Point(8, 46);
-            this.groupBox10.Name = "groupBox10";
-            this.groupBox10.Size = new System.Drawing.Size(1051, 144);
-            this.groupBox10.TabIndex = 240;
-            this.groupBox10.TabStop = false;
-            this.groupBox10.Text = "EXPEDIENTES";
-            // 
-            // dtgExpediente
-            // 
-            this.dtgExpediente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dtgExpediente.Location = new System.Drawing.Point(6, 22);
-            this.dtgExpediente.Name = "dtgExpediente";
-            this.dtgExpediente.Size = new System.Drawing.Size(1036, 115);
-            this.dtgExpediente.TabIndex = 2;
-            // 
-            // btnNuevoExpediente
-            // 
-            this.btnNuevoExpediente.BackColor = System.Drawing.Color.White;
-            this.btnNuevoExpediente.FlatAppearance.BorderColor = System.Drawing.Color.DarkCyan;
-            this.btnNuevoExpediente.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNuevoExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNuevoExpediente.ForeColor = System.Drawing.Color.DarkCyan;
-            this.btnNuevoExpediente.Location = new System.Drawing.Point(160, 10);
-            this.btnNuevoExpediente.Name = "btnNuevoExpediente";
-            this.btnNuevoExpediente.Size = new System.Drawing.Size(140, 30);
-            this.btnNuevoExpediente.TabIndex = 242;
-            this.btnNuevoExpediente.Text = "Nuevo Expediente";
-            this.btnNuevoExpediente.UseVisualStyleBackColor = false;
-            // 
-            // btnVerExpedientes
-            // 
-            this.btnVerExpedientes.BackColor = System.Drawing.Color.White;
-            this.btnVerExpedientes.FlatAppearance.BorderColor = System.Drawing.Color.RoyalBlue;
-            this.btnVerExpedientes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnVerExpedientes.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVerExpedientes.ForeColor = System.Drawing.Color.RoyalBlue;
-            this.btnVerExpedientes.Location = new System.Drawing.Point(14, 9);
-            this.btnVerExpedientes.Name = "btnVerExpedientes";
-            this.btnVerExpedientes.Size = new System.Drawing.Size(137, 30);
-            this.btnVerExpedientes.TabIndex = 241;
-            this.btnVerExpedientes.Text = "Ver expedientes";
-            this.btnVerExpedientes.UseVisualStyleBackColor = false;
-            this.btnVerExpedientes.Click += new System.EventHandler(this.btnVerExpedientes_Click);
+            this.dtgCausasExpediente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dtgCausasExpediente.Location = new System.Drawing.Point(6, 22);
+            this.dtgCausasExpediente.Name = "dtgCausasExpediente";
+            this.dtgCausasExpediente.Size = new System.Drawing.Size(1036, 216);
+            this.dtgCausasExpediente.TabIndex = 2;
             // 
             // FormInternoAdministrar
             // 
@@ -3781,6 +3806,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.dtgvUnificaciones)).EndInit();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
+            this.tabExpedientesEjecucion.ResumeLayout(false);
+            this.groupBox10.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).EndInit();
             this.tabHistorialProcesal.ResumeLayout(false);
             this.groupBox8.ResumeLayout(false);
             this.groupBox8.PerformLayout();
@@ -3809,9 +3837,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).EndInit();
             this.gboxDomicilio.ResumeLayout(false);
             this.gboxDomicilio.PerformLayout();
-            this.tabExpedientesEjecucion.ResumeLayout(false);
-            this.groupBox10.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dtgExpediente)).EndInit();
+            this.groupBox11.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dtgCausasExpediente)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -4103,5 +4130,7 @@
         private System.Windows.Forms.DataGridView dtgExpediente;
         private System.Windows.Forms.Button btnNuevoExpediente;
         private System.Windows.Forms.Button btnVerExpedientes;
+        private System.Windows.Forms.GroupBox groupBox11;
+        private System.Windows.Forms.DataGridView dtgCausasExpediente;
     }
 }
