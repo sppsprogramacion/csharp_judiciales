@@ -2534,10 +2534,16 @@ namespace CapaPresentacion
                 MessageBox.Show(errorResponse, "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+        //FIN REGION DOMICILIOS.......................................................
+        //........................................................................
+
+        #endregion DOMICILIOS
+
+
 
         private void btnVerExpedientes_Click(object sender, EventArgs e)
         {
-
+            this.CargarDataGridExpedientes();
         }
 
         private void btnNuevoExpediente_Click(object sender, EventArgs e)
@@ -2554,21 +2560,80 @@ namespace CapaPresentacion
                 if (formExpedienteNuevo.ShowDialog() == DialogResult.OK)
                 {
                     // Recién después de cerrar FormularioB, puedo leer el dato
-                    bool isExpedienteCreado = formExpedienteNuevo.isExpedienteCreado;
-                    if (isExpedienteCreado)
+                    //bool isExpedienteCreado = formExpedienteNuevo.isExpedienteCreado;
+                    if (true)
                     {
 
                         tabInterno.Enabled = false;
-                        this.CargarDataGridCausas();
+                        this.CargarDataGridExpedientes();
                         tabInterno.Enabled = true;
                     }
                 }
             }
         }
-        #endregion DOMICILIOS
-        //FIN REGION DOMICILIOS.......................................................
-        //........................................................................
 
+        //METODO PARA OBTENER LA LISTA DE CAUSAS Y CARGARLO EN UN DATA GRID 
+        async private void CargarDataGridExpedientes()
+        {
+            NExpedienteEjecucion nExpedienteEjecucion = new NExpedienteEjecucion();
+
+            if (txtIdIngresoVer.Text == null || txtIdIngresoVer.Text == "")
+            {
+                MessageBox.Show("El interno no tiene un ingreso valido", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            (List<DExpedienteEjecucion> listaExpedientes, string errorResponse) = await nExpedienteEjecucion.ListaExpedientesXIngreso(Convert.ToInt32(txtIdIngresoVer.Text));
+
+            if (listaExpedientes == null)
+            {
+                MessageBox.Show(errorResponse, "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                return;
+            }
+
+            var datosfiltrados = listaExpedientes
+                .Select(c => new
+                {
+                    IdExped = c.id_expediente_ejecucion,
+                    Expediente = c.numero_expediente,
+                    FechaExpediente = c.fecha_inicio_expediente,
+                    Juzgado = c.juzgado_ejecucion.juzgado,
+                    Pena = c.pena_total_anios + " año/s, " + c.pena_total_meses +  " mes/es " + c.pena_total_dias + " dias",
+                    Observaciones = c.observaciones,
+                    EsPrincipal = c.es_principal
+
+                })
+                .ToList();
+
+            dtgExpediente.DataSource = datosfiltrados;
+
+           
+
+            if (listaExpedientes.Count == 0)
+            {
+                MessageBox.Show("No se encontraron registros.", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+            }
+            else
+            {
+
+                dtgExpediente.Columns[2].Width = 150;
+                dtgExpediente.Focus();
+            }
+
+            foreach (DataGridViewRow row in dtgExpediente.Rows)
+            {
+                if (row.Cells["EsPrincipal"].Value != null && Convert.ToBoolean(row.Cells["EsPrincipal"].Value) == true)
+                {
+                    row.DefaultCellStyle.BackColor = Color.LightGreen; // Cambiar color de fondo
+                    row.DefaultCellStyle.ForeColor = Color.Black;    // Cambiar color del texto
+                }
+
+            }
+
+
+        }
+        //FIN METODO PARA OBTENER LA LISTA DE CAUSAS EN UN DATA GRID ...........
 
     }
 }

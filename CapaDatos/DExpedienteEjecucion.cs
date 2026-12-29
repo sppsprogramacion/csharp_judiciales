@@ -18,7 +18,7 @@ namespace CapaDatos
         public bool es_pena_unificada { get; set; }
         public int pena_total_anios { get; set; }
         public int pena_total_meses { get; set; }
-        public int pena_dias { get; set; }
+        public int pena_total_dias { get; set; }
         public DateTime? fecha_cumple_pena { get; set; }
         public bool vigente { get; set; }
         public bool es_principal { get; set; }

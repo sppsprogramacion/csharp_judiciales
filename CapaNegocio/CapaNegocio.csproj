@@ -45,6 +45,7 @@
     <Compile Include="NCausa.cs" />
     <Compile Include="NDepartamento.cs" />
     <Compile Include="NDomicilioInterno.cs" />
+    <Compile Include="NExpedienteEjecucion.cs" />
     <Compile Include="NHistorialPRocesal.cs" />
     <Compile Include="NIngresoInterno.cs" />
     <Compile Include="NListasGenerales.cs" />

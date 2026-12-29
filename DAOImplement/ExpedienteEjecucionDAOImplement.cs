@@ -37,7 +37,7 @@ namespace DAOImplement
                 StringContent content = new StringContent(expediente, Encoding.UTF8, "application/json");
 
                 // Enviar la solicitud HTTP POST
-                HttpResponseMessage httpResponse = await this.httpClient.PostAsync(url_base + "/causas", content);
+                HttpResponseMessage httpResponse = await this.httpClient.PostAsync(url_base + "/expedientes-ejecucion", content);
 
                 if (httpResponse.IsSuccessStatusCode)
                 {
@@ -77,11 +77,51 @@ namespace DAOImplement
         //..................................................................................
 
         //LISTA EXPEDIENTES POR INGRESO
-        public Task<(List<DExpedienteEjecucion>, string error)> ListaExpedientesXIngreso(int idIgreso)
+        public async Task<(List<DExpedienteEjecucion>, string error)> ListaExpedientesXIngreso(int idIgreso)
         {
-            throw new NotImplementedException();
-        }
+            //variable token
+            string token = SessionManager.Token;
+            List<DExpedienteEjecucion> listaExpedientes = new List<DExpedienteEjecucion>();
 
+            try
+            {
+                //agregar tpken a la cabecera
+                this.httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token);
+
+                HttpResponseMessage httpResponse = await httpClient.GetAsync(url_base + "/expedientes-ejecucion/lista-xingreso?id_ingreso=" + idIgreso);
+
+                if (httpResponse.IsSuccessStatusCode)
+                {
+                    var contentRespuesta = await httpResponse.Content.ReadAsStringAsync();
+                    listaExpedientes = JsonConvert.DeserializeObject<List<DExpedienteEjecucion>>(contentRespuesta);
+                    return (listaExpedientes, null);
+                }
+                else
+                {
+                    string errorMessage = await httpResponse.Content.ReadAsStringAsync();
+                    var mensaje = JObject.Parse(errorMessage)["message"]?.ToString();
+                    return (null, $"Error en la busqueda: {mensaje}");
+                }
+            }
+            catch (HttpRequestException httpRequestException)
+            {
+                // Capturar errores de la solicitud HTTP
+                return (null, $"Error de conexión: {httpRequestException.Message}");
+            }
+            catch (JsonException jsonException)
+            {
+                // Capturar errores en la serialización/deserialización de JSON                
+                return (null, $"Error inesperado");
+            }
+            catch (Exception ex)
+            {
+                // Manejo de errores (log, mensaje al usuario, etc.)
+                Console.WriteLine($"Error: {ex.Message}");
+                return (null, $"Error inesperado: {ex.Message}");
+            }
+        }
+        //FIN LISTA EXPEDIENTES POR INGRESO..................................................
+        //....................................................................................
 
         public Task<(DExpedienteEjecucion, string error)> BuscarExpedienteXId(int idExpediente)
         {
