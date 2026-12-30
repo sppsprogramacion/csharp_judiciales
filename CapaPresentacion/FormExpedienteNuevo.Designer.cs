@@ -29,6 +29,17 @@
         private void InitializeComponent()
         {
             this.groupNueva = new System.Windows.Forms.GroupBox();
+            this.dtpFechaCumple = new System.Windows.Forms.DateTimePicker();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.txtPenaMeses = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.txtPenaDias = new System.Windows.Forms.TextBox();
+            this.label8 = new System.Windows.Forms.Label();
+            this.txtPenaAnios = new System.Windows.Forms.TextBox();
+            this.chkEstaUnificada = new System.Windows.Forms.CheckBox();
+            this.dtpFechaExpediente = new System.Windows.Forms.DateTimePicker();
+            this.label6 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.txtObservaciones = new System.Windows.Forms.TextBox();
             this.label36 = new System.Windows.Forms.Label();
@@ -40,17 +51,6 @@
             this.btnGuardar = new System.Windows.Forms.Button();
             this.btnCancelar = new System.Windows.Forms.Button();
             this.txtExpediente = new System.Windows.Forms.TextBox();
-            this.dtpFechaExpediente = new System.Windows.Forms.DateTimePicker();
-            this.label6 = new System.Windows.Forms.Label();
-            this.chkEstaUnificada = new System.Windows.Forms.CheckBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.txtPenaMeses = new System.Windows.Forms.TextBox();
-            this.label7 = new System.Windows.Forms.Label();
-            this.txtPenaDias = new System.Windows.Forms.TextBox();
-            this.label8 = new System.Windows.Forms.Label();
-            this.txtPenaAnios = new System.Windows.Forms.TextBox();
-            this.dtpFechaCumple = new System.Windows.Forms.DateTimePicker();
-            this.label9 = new System.Windows.Forms.Label();
             this.groupNueva.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -84,6 +84,114 @@
             this.groupNueva.TabIndex = 219;
             this.groupNueva.TabStop = false;
             this.groupNueva.Text = "Nueva ";
+            // 
+            // dtpFechaCumple
+            // 
+            this.dtpFechaCumple.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpFechaCumple.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpFechaCumple.Location = new System.Drawing.Point(10, 237);
+            this.dtpFechaCumple.Name = "dtpFechaCumple";
+            this.dtpFechaCumple.Size = new System.Drawing.Size(119, 22);
+            this.dtpFechaCumple.TabIndex = 346;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(6, 222);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(89, 13);
+            this.label9.TabIndex = 347;
+            this.label9.Text = "FECHA CUMPLE";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(125, 181);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(76, 13);
+            this.label5.TabIndex = 345;
+            this.label5.Text = "PENA MESES";
+            // 
+            // txtPenaMeses
+            // 
+            this.txtPenaMeses.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtPenaMeses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPenaMeses.Location = new System.Drawing.Point(128, 196);
+            this.txtPenaMeses.Name = "txtPenaMeses";
+            this.txtPenaMeses.Size = new System.Drawing.Size(100, 21);
+            this.txtPenaMeses.TabIndex = 341;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(243, 181);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(64, 13);
+            this.label7.TabIndex = 344;
+            this.label7.Text = "PENA DIAS";
+            // 
+            // txtPenaDias
+            // 
+            this.txtPenaDias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtPenaDias.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPenaDias.Location = new System.Drawing.Point(246, 196);
+            this.txtPenaDias.Name = "txtPenaDias";
+            this.txtPenaDias.Size = new System.Drawing.Size(100, 21);
+            this.txtPenaDias.TabIndex = 342;
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(6, 181);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(69, 13);
+            this.label8.TabIndex = 343;
+            this.label8.Text = "PENA AÑOS";
+            // 
+            // txtPenaAnios
+            // 
+            this.txtPenaAnios.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtPenaAnios.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPenaAnios.Location = new System.Drawing.Point(9, 196);
+            this.txtPenaAnios.Name = "txtPenaAnios";
+            this.txtPenaAnios.Size = new System.Drawing.Size(100, 21);
+            this.txtPenaAnios.TabIndex = 340;
+            // 
+            // chkEstaUnificada
+            // 
+            this.chkEstaUnificada.AutoSize = true;
+            this.chkEstaUnificada.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEstaUnificada.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEstaUnificada.ForeColor = System.Drawing.Color.DarkBlue;
+            this.chkEstaUnificada.Location = new System.Drawing.Point(9, 151);
+            this.chkEstaUnificada.Name = "chkEstaUnificada";
+            this.chkEstaUnificada.Size = new System.Drawing.Size(176, 20);
+            this.chkEstaUnificada.TabIndex = 339;
+            this.chkEstaUnificada.Text = "ESTA PENA UNIFICADA";
+            this.chkEstaUnificada.UseVisualStyleBackColor = false;
+            // 
+            // dtpFechaExpediente
+            // 
+            this.dtpFechaExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpFechaExpediente.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpFechaExpediente.Location = new System.Drawing.Point(247, 71);
+            this.dtpFechaExpediente.Name = "dtpFechaExpediente";
+            this.dtpFechaExpediente.Size = new System.Drawing.Size(119, 22);
+            this.dtpFechaExpediente.TabIndex = 337;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(243, 56);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(113, 13);
+            this.label6.TabIndex = 338;
+            this.label6.Text = "FECHA EXPEDIENTE";
             // 
             // label4
             // 
@@ -180,6 +288,7 @@
             this.btnGuardar.TabIndex = 12;
             this.btnGuardar.Text = "Guardar";
             this.btnGuardar.UseVisualStyleBackColor = false;
+            this.btnGuardar.Click += new System.EventHandler(this.btnGuardar_Click);
             // 
             // btnCancelar
             // 
@@ -203,119 +312,6 @@
             this.txtExpediente.Name = "txtExpediente";
             this.txtExpediente.Size = new System.Drawing.Size(221, 21);
             this.txtExpediente.TabIndex = 2;
-            // 
-            // dtpFechaExpediente
-            // 
-            this.dtpFechaExpediente.Enabled = false;
-            this.dtpFechaExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFechaExpediente.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFechaExpediente.Location = new System.Drawing.Point(247, 71);
-            this.dtpFechaExpediente.Name = "dtpFechaExpediente";
-            this.dtpFechaExpediente.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaExpediente.TabIndex = 337;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(243, 56);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(113, 13);
-            this.label6.TabIndex = 338;
-            this.label6.Text = "FECHA EXPEDIENTE";
-            // 
-            // chkEstaUnificada
-            // 
-            this.chkEstaUnificada.AutoSize = true;
-            this.chkEstaUnificada.BackColor = System.Drawing.Color.SkyBlue;
-            this.chkEstaUnificada.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkEstaUnificada.ForeColor = System.Drawing.Color.DarkBlue;
-            this.chkEstaUnificada.Location = new System.Drawing.Point(9, 151);
-            this.chkEstaUnificada.Name = "chkEstaUnificada";
-            this.chkEstaUnificada.Size = new System.Drawing.Size(176, 20);
-            this.chkEstaUnificada.TabIndex = 339;
-            this.chkEstaUnificada.Text = "ESTA PENA UNIFICADA";
-            this.chkEstaUnificada.UseVisualStyleBackColor = false;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(125, 181);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(76, 13);
-            this.label5.TabIndex = 345;
-            this.label5.Text = "PENA MESES";
-            // 
-            // txtPenaMeses
-            // 
-            this.txtPenaMeses.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaMeses.Enabled = false;
-            this.txtPenaMeses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaMeses.Location = new System.Drawing.Point(128, 196);
-            this.txtPenaMeses.Name = "txtPenaMeses";
-            this.txtPenaMeses.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaMeses.TabIndex = 341;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(243, 181);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(64, 13);
-            this.label7.TabIndex = 344;
-            this.label7.Text = "PENA DIAS";
-            // 
-            // txtPenaDias
-            // 
-            this.txtPenaDias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaDias.Enabled = false;
-            this.txtPenaDias.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaDias.Location = new System.Drawing.Point(246, 196);
-            this.txtPenaDias.Name = "txtPenaDias";
-            this.txtPenaDias.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaDias.TabIndex = 342;
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(6, 181);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(69, 13);
-            this.label8.TabIndex = 343;
-            this.label8.Text = "PENA AÑOS";
-            // 
-            // txtPenaAnios
-            // 
-            this.txtPenaAnios.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaAnios.Enabled = false;
-            this.txtPenaAnios.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaAnios.Location = new System.Drawing.Point(9, 196);
-            this.txtPenaAnios.Name = "txtPenaAnios";
-            this.txtPenaAnios.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaAnios.TabIndex = 340;
-            // 
-            // dtpFechaCumple
-            // 
-            this.dtpFechaCumple.Enabled = false;
-            this.dtpFechaCumple.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFechaCumple.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFechaCumple.Location = new System.Drawing.Point(10, 237);
-            this.dtpFechaCumple.Name = "dtpFechaCumple";
-            this.dtpFechaCumple.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaCumple.TabIndex = 346;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(6, 222);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(89, 13);
-            this.label9.TabIndex = 347;
-            this.label9.Text = "FECHA CUMPLE";
             // 
             // FormExpedienteNuevo
             // 

@@ -2560,8 +2560,8 @@ namespace CapaPresentacion
                 if (formExpedienteNuevo.ShowDialog() == DialogResult.OK)
                 {
                     // Recién después de cerrar FormularioB, puedo leer el dato
-                    //bool isExpedienteCreado = formExpedienteNuevo.isExpedienteCreado;
-                    if (true)
+                    bool isExpedienteCreado = formExpedienteNuevo.isCreadoExpediente;
+                    if (isExpedienteCreado == true)
                     {
 
                         tabInterno.Enabled = false;
