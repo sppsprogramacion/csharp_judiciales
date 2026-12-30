@@ -1967,6 +1967,7 @@ namespace CapaPresentacion
                     }
                 }
             }
+        
         }
 
 
@@ -2572,6 +2573,45 @@ namespace CapaPresentacion
             }
         }
 
+
+        private void dtgExpediente_KeyDown(object sender, KeyEventArgs e)
+        {
+            //AL PRESIONAR ENTER MOSTRAR
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+
+                if (dtgExpediente.SelectedRows.Count > 0)
+                {
+                    int idExpediente;
+                    
+                    
+                    idExpediente = Convert.ToInt32(dtgExpediente.CurrentRow.Cells["IdExped"].Value.ToString());
+
+
+                    if (idExpediente > 0)
+                    {
+                        txtIdExpediente.Text = idExpediente.ToString();
+                        txtExpediente.Text = dtgExpediente.CurrentRow.Cells["Expediente"].Value.ToString();
+                        txtFechaExpediente.Text = Convert.ToDateTime(dtgExpediente.CurrentRow.Cells["FechaExpediente"].Value).ToString("dd/MM/yyyy");
+                        txtJuzgadoExpediente.Text = dtgExpediente.CurrentRow.Cells["Juzgado"].Value?.ToString();
+                        txtPenaExpediente.Text = dtgExpediente.CurrentRow.Cells["Pena"].Value?.ToString();
+                        txtFechaCumpleExpediente.Text = Convert.ToDateTime(dtgExpediente.CurrentRow.Cells["FechaCumple"].Value).ToString("dd/MM/yyyy");
+                        txtObservacionesExpediente.Text = dtgExpediente.CurrentRow.Cells["Observaciones"].Value?.ToString();
+                        //chkEsCausaPrincipal.Checked = dtgExpediente.
+                        chkEsExpedientePrincipal.Checked = Convert.ToBoolean(dtgExpediente.CurrentRow.Cells["EsPrincipal"].Value.ToString());
+                        chkEstaUnificada.Checked = Convert.ToBoolean(dtgExpediente.CurrentRow.Cells["EsPenaUnificada"].Value.ToString());
+                    }
+                    else
+                    {
+                        MessageBox.Show("Debe seleccionar una traslado.", "Judiciales", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    }
+                }
+            }
+
+        }
+
+
         //METODO PARA OBTENER LA LISTA DE CAUSAS Y CARGARLO EN UN DATA GRID 
         async private void CargarDataGridExpedientes()
         {
@@ -2598,9 +2638,11 @@ namespace CapaPresentacion
                     Expediente = c.numero_expediente,
                     FechaExpediente = c.fecha_inicio_expediente,
                     Juzgado = c.juzgado_ejecucion.juzgado,
-                    Pena = c.pena_total_anios + " año/s, " + c.pena_total_meses +  " mes/es " + c.pena_total_dias + " dias",
+                    Pena = c.pena_total_anios + " año/s, " + c.pena_total_meses +  " mes/es, " + c.pena_total_dias + " dias",
+                    FechaCumple = c.fecha_cumple_pena,
                     Observaciones = c.observaciones,
-                    EsPrincipal = c.es_principal
+                    EsPrincipal = c.es_principal,
+                    EsPenaUnificada = c.es_pena_unificada
 
                 })
                 .ToList();
@@ -2634,6 +2676,7 @@ namespace CapaPresentacion
 
         }
         //FIN METODO PARA OBTENER LA LISTA DE CAUSAS EN UN DATA GRID ...........
+
 
     }
 }

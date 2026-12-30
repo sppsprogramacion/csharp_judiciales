@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormInternoAdministrar));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.tabInterno = new System.Windows.Forms.TabControl();
             this.tabDatosPrincipales = new System.Windows.Forms.TabPage();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
@@ -172,6 +172,20 @@
             this.dtpFechaAlojamiento = new System.Windows.Forms.DateTimePicker();
             this.label77 = new System.Windows.Forms.Label();
             this.tabExpedientesEjecucion = new System.Windows.Forms.TabPage();
+            this.groupNueva = new System.Windows.Forms.GroupBox();
+            this.label98 = new System.Windows.Forms.Label();
+            this.label102 = new System.Windows.Forms.Label();
+            this.txtPenaExpediente = new System.Windows.Forms.TextBox();
+            this.chkEstaUnificada = new System.Windows.Forms.CheckBox();
+            this.label103 = new System.Windows.Forms.Label();
+            this.label104 = new System.Windows.Forms.Label();
+            this.txtObservacionesExpediente = new System.Windows.Forms.TextBox();
+            this.label105 = new System.Windows.Forms.Label();
+            this.chkEsExpedientePrincipal = new System.Windows.Forms.CheckBox();
+            this.label106 = new System.Windows.Forms.Label();
+            this.txtIdExpediente = new System.Windows.Forms.TextBox();
+            this.label107 = new System.Windows.Forms.Label();
+            this.txtExpediente = new System.Windows.Forms.TextBox();
             this.groupBox11 = new System.Windows.Forms.GroupBox();
             this.dtgCausasExpediente = new System.Windows.Forms.DataGridView();
             this.btnNuevoExpediente = new System.Windows.Forms.Button();
@@ -318,27 +332,9 @@
             this.label56 = new System.Windows.Forms.Label();
             this.txtIdDomicilio = new System.Windows.Forms.TextBox();
             this.label57 = new System.Windows.Forms.Label();
-            this.groupNueva = new System.Windows.Forms.GroupBox();
-            this.dtpFechaCumple = new System.Windows.Forms.DateTimePicker();
-            this.label98 = new System.Windows.Forms.Label();
-            this.label100 = new System.Windows.Forms.Label();
-            this.txtPenaMeses = new System.Windows.Forms.TextBox();
-            this.label101 = new System.Windows.Forms.Label();
-            this.txtPenaDias = new System.Windows.Forms.TextBox();
-            this.label102 = new System.Windows.Forms.Label();
-            this.txtPenaAnios = new System.Windows.Forms.TextBox();
-            this.chkEstaUnificada = new System.Windows.Forms.CheckBox();
-            this.dtpFechaExpediente = new System.Windows.Forms.DateTimePicker();
-            this.label103 = new System.Windows.Forms.Label();
-            this.label104 = new System.Windows.Forms.Label();
-            this.txtObservaciones = new System.Windows.Forms.TextBox();
-            this.label105 = new System.Windows.Forms.Label();
-            this.chkEsCausaPrincipal = new System.Windows.Forms.CheckBox();
-            this.label106 = new System.Windows.Forms.Label();
-            this.txtIdIngreso = new System.Windows.Forms.TextBox();
-            this.cmbJuzgado = new System.Windows.Forms.ComboBox();
-            this.label107 = new System.Windows.Forms.Label();
-            this.txtExpediente = new System.Windows.Forms.TextBox();
+            this.txtFechaCumpleExpediente = new System.Windows.Forms.TextBox();
+            this.txtJuzgadoExpediente = new System.Windows.Forms.TextBox();
+            this.txtFechaExpediente = new System.Windows.Forms.TextBox();
             this.tabInterno.SuspendLayout();
             this.tabDatosPrincipales.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -357,6 +353,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.dtgvUnificaciones)).BeginInit();
             this.groupBox2.SuspendLayout();
             this.tabExpedientesEjecucion.SuspendLayout();
+            this.groupNueva.SuspendLayout();
             this.groupBox11.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgCausasExpediente)).BeginInit();
             this.groupBox10.SuspendLayout();
@@ -380,7 +377,6 @@
             this.gboxDomicilios.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).BeginInit();
             this.gboxDomicilio.SuspendLayout();
-            this.groupNueva.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabInterno
@@ -2057,13 +2053,176 @@
             this.tabExpedientesEjecucion.Text = "Expedientes Ejecucion";
             this.tabExpedientesEjecucion.UseVisualStyleBackColor = true;
             // 
+            // groupNueva
+            // 
+            this.groupNueva.Controls.Add(this.txtFechaExpediente);
+            this.groupNueva.Controls.Add(this.txtJuzgadoExpediente);
+            this.groupNueva.Controls.Add(this.txtFechaCumpleExpediente);
+            this.groupNueva.Controls.Add(this.label98);
+            this.groupNueva.Controls.Add(this.label102);
+            this.groupNueva.Controls.Add(this.txtPenaExpediente);
+            this.groupNueva.Controls.Add(this.chkEstaUnificada);
+            this.groupNueva.Controls.Add(this.label103);
+            this.groupNueva.Controls.Add(this.label104);
+            this.groupNueva.Controls.Add(this.txtObservacionesExpediente);
+            this.groupNueva.Controls.Add(this.label105);
+            this.groupNueva.Controls.Add(this.chkEsExpedientePrincipal);
+            this.groupNueva.Controls.Add(this.label106);
+            this.groupNueva.Controls.Add(this.txtIdExpediente);
+            this.groupNueva.Controls.Add(this.label107);
+            this.groupNueva.Controls.Add(this.txtExpediente);
+            this.groupNueva.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupNueva.Location = new System.Drawing.Point(8, 198);
+            this.groupNueva.Name = "groupNueva";
+            this.groupNueva.Size = new System.Drawing.Size(1051, 219);
+            this.groupNueva.TabIndex = 243;
+            this.groupNueva.TabStop = false;
+            this.groupNueva.Text = "EXPEDIENTE";
+            // 
+            // label98
+            // 
+            this.label98.AutoSize = true;
+            this.label98.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label98.Location = new System.Drawing.Point(363, 97);
+            this.label98.Name = "label98";
+            this.label98.Size = new System.Drawing.Size(89, 13);
+            this.label98.TabIndex = 347;
+            this.label98.Text = "FECHA CUMPLE";
+            // 
+            // label102
+            // 
+            this.label102.AutoSize = true;
+            this.label102.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label102.Location = new System.Drawing.Point(9, 98);
+            this.label102.Name = "label102";
+            this.label102.Size = new System.Drawing.Size(36, 13);
+            this.label102.TabIndex = 343;
+            this.label102.Text = "PENA";
+            // 
+            // txtPenaExpediente
+            // 
+            this.txtPenaExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtPenaExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtPenaExpediente.Location = new System.Drawing.Point(12, 113);
+            this.txtPenaExpediente.Name = "txtPenaExpediente";
+            this.txtPenaExpediente.ReadOnly = true;
+            this.txtPenaExpediente.Size = new System.Drawing.Size(335, 21);
+            this.txtPenaExpediente.TabIndex = 340;
+            // 
+            // chkEstaUnificada
+            // 
+            this.chkEstaUnificada.AutoSize = true;
+            this.chkEstaUnificada.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEstaUnificada.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEstaUnificada.ForeColor = System.Drawing.Color.DarkBlue;
+            this.chkEstaUnificada.Location = new System.Drawing.Point(12, 68);
+            this.chkEstaUnificada.Name = "chkEstaUnificada";
+            this.chkEstaUnificada.Size = new System.Drawing.Size(176, 20);
+            this.chkEstaUnificada.TabIndex = 339;
+            this.chkEstaUnificada.Text = "ESTA PENA UNIFICADA";
+            this.chkEstaUnificada.UseVisualStyleBackColor = false;
+            // 
+            // label103
+            // 
+            this.label103.AutoSize = true;
+            this.label103.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label103.Location = new System.Drawing.Point(383, 18);
+            this.label103.Name = "label103";
+            this.label103.Size = new System.Drawing.Size(113, 13);
+            this.label103.TabIndex = 338;
+            this.label103.Text = "FECHA EXPEDIENTE";
+            // 
+            // label104
+            // 
+            this.label104.AutoSize = true;
+            this.label104.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label104.Location = new System.Drawing.Point(9, 140);
+            this.label104.Name = "label104";
+            this.label104.Size = new System.Drawing.Size(108, 15);
+            this.label104.TabIndex = 336;
+            this.label104.Text = "OBSERVACIONES";
+            // 
+            // txtObservacionesExpediente
+            // 
+            this.txtObservacionesExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtObservacionesExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtObservacionesExpediente.Location = new System.Drawing.Point(12, 157);
+            this.txtObservacionesExpediente.Multiline = true;
+            this.txtObservacionesExpediente.Name = "txtObservacionesExpediente";
+            this.txtObservacionesExpediente.ReadOnly = true;
+            this.txtObservacionesExpediente.Size = new System.Drawing.Size(1020, 48);
+            this.txtObservacionesExpediente.TabIndex = 335;
+            // 
+            // label105
+            // 
+            this.label105.AutoSize = true;
+            this.label105.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label105.Location = new System.Drawing.Point(149, 18);
+            this.label105.Name = "label105";
+            this.label105.Size = new System.Drawing.Size(106, 15);
+            this.label105.TabIndex = 326;
+            this.label105.Text = "CJ / EXPEDIENTE";
+            // 
+            // chkEsExpedientePrincipal
+            // 
+            this.chkEsExpedientePrincipal.AutoSize = true;
+            this.chkEsExpedientePrincipal.BackColor = System.Drawing.Color.SkyBlue;
+            this.chkEsExpedientePrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkEsExpedientePrincipal.ForeColor = System.Drawing.Color.DarkBlue;
+            this.chkEsExpedientePrincipal.Location = new System.Drawing.Point(248, 68);
+            this.chkEsExpedientePrincipal.Name = "chkEsExpedientePrincipal";
+            this.chkEsExpedientePrincipal.Size = new System.Drawing.Size(204, 20);
+            this.chkEsExpedientePrincipal.TabIndex = 317;
+            this.chkEsExpedientePrincipal.Text = "ES EXPEDIENTE PRINCIPAL";
+            this.chkEsExpedientePrincipal.UseVisualStyleBackColor = false;
+            // 
+            // label106
+            // 
+            this.label106.AutoSize = true;
+            this.label106.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label106.Location = new System.Drawing.Point(8, 18);
+            this.label106.Name = "label106";
+            this.label106.Size = new System.Drawing.Size(98, 15);
+            this.label106.TabIndex = 254;
+            this.label106.Text = "ID EXPEDIENTE";
+            // 
+            // txtIdExpediente
+            // 
+            this.txtIdExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtIdExpediente.Enabled = false;
+            this.txtIdExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtIdExpediente.Location = new System.Drawing.Point(11, 35);
+            this.txtIdExpediente.Name = "txtIdExpediente";
+            this.txtIdExpediente.Size = new System.Drawing.Size(125, 21);
+            this.txtIdExpediente.TabIndex = 253;
+            // 
+            // label107
+            // 
+            this.label107.AutoSize = true;
+            this.label107.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label107.Location = new System.Drawing.Point(512, 16);
+            this.label107.Name = "label107";
+            this.label107.Size = new System.Drawing.Size(63, 15);
+            this.label107.TabIndex = 238;
+            this.label107.Text = "JUZGADO";
+            // 
+            // txtExpediente
+            // 
+            this.txtExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtExpediente.Location = new System.Drawing.Point(150, 34);
+            this.txtExpediente.Name = "txtExpediente";
+            this.txtExpediente.ReadOnly = true;
+            this.txtExpediente.Size = new System.Drawing.Size(221, 21);
+            this.txtExpediente.TabIndex = 2;
+            // 
             // groupBox11
             // 
             this.groupBox11.Controls.Add(this.dtgCausasExpediente);
             this.groupBox11.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox11.Location = new System.Drawing.Point(14, 428);
+            this.groupBox11.Location = new System.Drawing.Point(10, 428);
             this.groupBox11.Name = "groupBox11";
-            this.groupBox11.Size = new System.Drawing.Size(1051, 244);
+            this.groupBox11.Size = new System.Drawing.Size(1045, 259);
             this.groupBox11.TabIndex = 241;
             this.groupBox11.TabStop = false;
             this.groupBox11.Text = "CAUSAS";
@@ -2071,9 +2230,9 @@
             // dtgCausasExpediente
             // 
             this.dtgCausasExpediente.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dtgCausasExpediente.Location = new System.Drawing.Point(6, 22);
+            this.dtgCausasExpediente.Location = new System.Drawing.Point(10, 22);
             this.dtgCausasExpediente.Name = "dtgCausasExpediente";
-            this.dtgCausasExpediente.Size = new System.Drawing.Size(1036, 216);
+            this.dtgCausasExpediente.Size = new System.Drawing.Size(1020, 216);
             this.dtgCausasExpediente.TabIndex = 2;
             // 
             // btnNuevoExpediente
@@ -2124,6 +2283,7 @@
             this.dtgExpediente.Name = "dtgExpediente";
             this.dtgExpediente.Size = new System.Drawing.Size(1036, 115);
             this.dtgExpediente.TabIndex = 2;
+            this.dtgExpediente.KeyDown += new System.Windows.Forms.KeyEventHandler(this.dtgExpediente_KeyDown);
             // 
             // tabHistorialProcesal
             // 
@@ -2180,10 +2340,10 @@
             this.dtgHistorialProcesal.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dtgHistorialProcesal.Location = new System.Drawing.Point(12, 68);
             this.dtgHistorialProcesal.Name = "dtgHistorialProcesal";
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.Black;
-            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            this.dtgHistorialProcesal.RowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dtgHistorialProcesal.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dtgHistorialProcesal.Size = new System.Drawing.Size(1033, 579);
             this.dtgHistorialProcesal.TabIndex = 63;
@@ -3791,233 +3951,35 @@
             this.label57.TabIndex = 72;
             this.label57.Text = "USUARIO CARGA:";
             // 
-            // groupNueva
+            // txtFechaCumpleExpediente
             // 
-            this.groupNueva.Controls.Add(this.dtpFechaCumple);
-            this.groupNueva.Controls.Add(this.label98);
-            this.groupNueva.Controls.Add(this.label100);
-            this.groupNueva.Controls.Add(this.txtPenaMeses);
-            this.groupNueva.Controls.Add(this.label101);
-            this.groupNueva.Controls.Add(this.txtPenaDias);
-            this.groupNueva.Controls.Add(this.label102);
-            this.groupNueva.Controls.Add(this.txtPenaAnios);
-            this.groupNueva.Controls.Add(this.chkEstaUnificada);
-            this.groupNueva.Controls.Add(this.dtpFechaExpediente);
-            this.groupNueva.Controls.Add(this.label103);
-            this.groupNueva.Controls.Add(this.label104);
-            this.groupNueva.Controls.Add(this.txtObservaciones);
-            this.groupNueva.Controls.Add(this.label105);
-            this.groupNueva.Controls.Add(this.chkEsCausaPrincipal);
-            this.groupNueva.Controls.Add(this.label106);
-            this.groupNueva.Controls.Add(this.txtIdIngreso);
-            this.groupNueva.Controls.Add(this.cmbJuzgado);
-            this.groupNueva.Controls.Add(this.label107);
-            this.groupNueva.Controls.Add(this.txtExpediente);
-            this.groupNueva.Location = new System.Drawing.Point(8, 198);
-            this.groupNueva.Name = "groupNueva";
-            this.groupNueva.Size = new System.Drawing.Size(1051, 219);
-            this.groupNueva.TabIndex = 243;
-            this.groupNueva.TabStop = false;
-            this.groupNueva.Text = "Nueva ";
+            this.txtFechaCumpleExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtFechaCumpleExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtFechaCumpleExpediente.Location = new System.Drawing.Point(366, 113);
+            this.txtFechaCumpleExpediente.Name = "txtFechaCumpleExpediente";
+            this.txtFechaCumpleExpediente.ReadOnly = true;
+            this.txtFechaCumpleExpediente.Size = new System.Drawing.Size(116, 21);
+            this.txtFechaCumpleExpediente.TabIndex = 348;
             // 
-            // dtpFechaCumple
+            // txtJuzgadoExpediente
             // 
-            this.dtpFechaCumple.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFechaCumple.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFechaCumple.Location = new System.Drawing.Point(367, 109);
-            this.dtpFechaCumple.Name = "dtpFechaCumple";
-            this.dtpFechaCumple.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaCumple.TabIndex = 346;
+            this.txtJuzgadoExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtJuzgadoExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtJuzgadoExpediente.Location = new System.Drawing.Point(515, 34);
+            this.txtJuzgadoExpediente.Name = "txtJuzgadoExpediente";
+            this.txtJuzgadoExpediente.ReadOnly = true;
+            this.txtJuzgadoExpediente.Size = new System.Drawing.Size(517, 21);
+            this.txtJuzgadoExpediente.TabIndex = 350;
             // 
-            // label98
+            // txtFechaExpediente
             // 
-            this.label98.AutoSize = true;
-            this.label98.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label98.Location = new System.Drawing.Point(363, 94);
-            this.label98.Name = "label98";
-            this.label98.Size = new System.Drawing.Size(89, 13);
-            this.label98.TabIndex = 347;
-            this.label98.Text = "FECHA CUMPLE";
-            // 
-            // label100
-            // 
-            this.label100.AutoSize = true;
-            this.label100.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label100.Location = new System.Drawing.Point(128, 94);
-            this.label100.Name = "label100";
-            this.label100.Size = new System.Drawing.Size(76, 13);
-            this.label100.TabIndex = 345;
-            this.label100.Text = "PENA MESES";
-            // 
-            // txtPenaMeses
-            // 
-            this.txtPenaMeses.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaMeses.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaMeses.Location = new System.Drawing.Point(131, 109);
-            this.txtPenaMeses.Name = "txtPenaMeses";
-            this.txtPenaMeses.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaMeses.TabIndex = 341;
-            // 
-            // label101
-            // 
-            this.label101.AutoSize = true;
-            this.label101.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label101.Location = new System.Drawing.Point(246, 94);
-            this.label101.Name = "label101";
-            this.label101.Size = new System.Drawing.Size(64, 13);
-            this.label101.TabIndex = 344;
-            this.label101.Text = "PENA DIAS";
-            // 
-            // txtPenaDias
-            // 
-            this.txtPenaDias.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaDias.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaDias.Location = new System.Drawing.Point(249, 109);
-            this.txtPenaDias.Name = "txtPenaDias";
-            this.txtPenaDias.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaDias.TabIndex = 342;
-            // 
-            // label102
-            // 
-            this.label102.AutoSize = true;
-            this.label102.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label102.Location = new System.Drawing.Point(9, 94);
-            this.label102.Name = "label102";
-            this.label102.Size = new System.Drawing.Size(69, 13);
-            this.label102.TabIndex = 343;
-            this.label102.Text = "PENA AÑOS";
-            // 
-            // txtPenaAnios
-            // 
-            this.txtPenaAnios.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtPenaAnios.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPenaAnios.Location = new System.Drawing.Point(12, 109);
-            this.txtPenaAnios.Name = "txtPenaAnios";
-            this.txtPenaAnios.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaAnios.TabIndex = 340;
-            // 
-            // chkEstaUnificada
-            // 
-            this.chkEstaUnificada.AutoSize = true;
-            this.chkEstaUnificada.BackColor = System.Drawing.Color.SkyBlue;
-            this.chkEstaUnificada.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkEstaUnificada.ForeColor = System.Drawing.Color.DarkBlue;
-            this.chkEstaUnificada.Location = new System.Drawing.Point(12, 64);
-            this.chkEstaUnificada.Name = "chkEstaUnificada";
-            this.chkEstaUnificada.Size = new System.Drawing.Size(176, 20);
-            this.chkEstaUnificada.TabIndex = 339;
-            this.chkEstaUnificada.Text = "ESTA PENA UNIFICADA";
-            this.chkEstaUnificada.UseVisualStyleBackColor = false;
-            // 
-            // dtpFechaExpediente
-            // 
-            this.dtpFechaExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpFechaExpediente.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpFechaExpediente.Location = new System.Drawing.Point(388, 33);
-            this.dtpFechaExpediente.Name = "dtpFechaExpediente";
-            this.dtpFechaExpediente.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaExpediente.TabIndex = 337;
-            // 
-            // label103
-            // 
-            this.label103.AutoSize = true;
-            this.label103.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label103.Location = new System.Drawing.Point(384, 18);
-            this.label103.Name = "label103";
-            this.label103.Size = new System.Drawing.Size(113, 13);
-            this.label103.TabIndex = 338;
-            this.label103.Text = "FECHA EXPEDIENTE";
-            // 
-            // label104
-            // 
-            this.label104.AutoSize = true;
-            this.label104.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label104.Location = new System.Drawing.Point(9, 136);
-            this.label104.Name = "label104";
-            this.label104.Size = new System.Drawing.Size(108, 15);
-            this.label104.TabIndex = 336;
-            this.label104.Text = "OBSERVACIONES";
-            // 
-            // txtObservaciones
-            // 
-            this.txtObservaciones.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtObservaciones.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtObservaciones.Location = new System.Drawing.Point(12, 153);
-            this.txtObservaciones.Multiline = true;
-            this.txtObservaciones.Name = "txtObservaciones";
-            this.txtObservaciones.Size = new System.Drawing.Size(1030, 48);
-            this.txtObservaciones.TabIndex = 335;
-            // 
-            // label105
-            // 
-            this.label105.AutoSize = true;
-            this.label105.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label105.Location = new System.Drawing.Point(149, 18);
-            this.label105.Name = "label105";
-            this.label105.Size = new System.Drawing.Size(106, 15);
-            this.label105.TabIndex = 326;
-            this.label105.Text = "CJ / EXPEDIENTE";
-            // 
-            // chkEsCausaPrincipal
-            // 
-            this.chkEsCausaPrincipal.AutoSize = true;
-            this.chkEsCausaPrincipal.BackColor = System.Drawing.Color.SkyBlue;
-            this.chkEsCausaPrincipal.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.chkEsCausaPrincipal.ForeColor = System.Drawing.Color.DarkBlue;
-            this.chkEsCausaPrincipal.Location = new System.Drawing.Point(248, 64);
-            this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
-            this.chkEsCausaPrincipal.Size = new System.Drawing.Size(204, 20);
-            this.chkEsCausaPrincipal.TabIndex = 317;
-            this.chkEsCausaPrincipal.Text = "ES EXPEDIENTE PRINCIPAL";
-            this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
-            // 
-            // label106
-            // 
-            this.label106.AutoSize = true;
-            this.label106.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label106.Location = new System.Drawing.Point(8, 14);
-            this.label106.Name = "label106";
-            this.label106.Size = new System.Drawing.Size(77, 15);
-            this.label106.TabIndex = 254;
-            this.label106.Text = "ID INGRESO";
-            // 
-            // txtIdIngreso
-            // 
-            this.txtIdIngreso.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtIdIngreso.Enabled = false;
-            this.txtIdIngreso.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIdIngreso.Location = new System.Drawing.Point(11, 31);
-            this.txtIdIngreso.Name = "txtIdIngreso";
-            this.txtIdIngreso.Size = new System.Drawing.Size(125, 21);
-            this.txtIdIngreso.TabIndex = 253;
-            // 
-            // cmbJuzgado
-            // 
-            this.cmbJuzgado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbJuzgado.FormattingEnabled = true;
-            this.cmbJuzgado.Location = new System.Drawing.Point(521, 33);
-            this.cmbJuzgado.Name = "cmbJuzgado";
-            this.cmbJuzgado.Size = new System.Drawing.Size(521, 23);
-            this.cmbJuzgado.TabIndex = 6;
-            // 
-            // label107
-            // 
-            this.label107.AutoSize = true;
-            this.label107.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label107.Location = new System.Drawing.Point(518, 16);
-            this.label107.Name = "label107";
-            this.label107.Size = new System.Drawing.Size(63, 15);
-            this.label107.TabIndex = 238;
-            this.label107.Text = "JUZGADO";
-            // 
-            // txtExpediente
-            // 
-            this.txtExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtExpediente.Location = new System.Drawing.Point(150, 34);
-            this.txtExpediente.Name = "txtExpediente";
-            this.txtExpediente.Size = new System.Drawing.Size(221, 21);
-            this.txtExpediente.TabIndex = 2;
+            this.txtFechaExpediente.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtFechaExpediente.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtFechaExpediente.Location = new System.Drawing.Point(386, 34);
+            this.txtFechaExpediente.Name = "txtFechaExpediente";
+            this.txtFechaExpediente.ReadOnly = true;
+            this.txtFechaExpediente.Size = new System.Drawing.Size(116, 21);
+            this.txtFechaExpediente.TabIndex = 351;
             // 
             // FormInternoAdministrar
             // 
@@ -4058,6 +4020,8 @@
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.tabExpedientesEjecucion.ResumeLayout(false);
+            this.groupNueva.ResumeLayout(false);
+            this.groupNueva.PerformLayout();
             this.groupBox11.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dtgCausasExpediente)).EndInit();
             this.groupBox10.ResumeLayout(false);
@@ -4090,8 +4054,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.dtgDomicilios)).EndInit();
             this.gboxDomicilio.ResumeLayout(false);
             this.gboxDomicilio.PerformLayout();
-            this.groupNueva.ResumeLayout(false);
-            this.groupNueva.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -4386,25 +4348,21 @@
         private System.Windows.Forms.GroupBox groupBox11;
         private System.Windows.Forms.DataGridView dtgCausasExpediente;
         private System.Windows.Forms.GroupBox groupNueva;
-        private System.Windows.Forms.DateTimePicker dtpFechaCumple;
         private System.Windows.Forms.Label label98;
-        private System.Windows.Forms.Label label100;
-        private System.Windows.Forms.TextBox txtPenaMeses;
-        private System.Windows.Forms.Label label101;
-        private System.Windows.Forms.TextBox txtPenaDias;
         private System.Windows.Forms.Label label102;
-        private System.Windows.Forms.TextBox txtPenaAnios;
+        private System.Windows.Forms.TextBox txtPenaExpediente;
         private System.Windows.Forms.CheckBox chkEstaUnificada;
-        private System.Windows.Forms.DateTimePicker dtpFechaExpediente;
         private System.Windows.Forms.Label label103;
         private System.Windows.Forms.Label label104;
-        private System.Windows.Forms.TextBox txtObservaciones;
+        private System.Windows.Forms.TextBox txtObservacionesExpediente;
         private System.Windows.Forms.Label label105;
-        private System.Windows.Forms.CheckBox chkEsCausaPrincipal;
+        private System.Windows.Forms.CheckBox chkEsExpedientePrincipal;
         private System.Windows.Forms.Label label106;
-        private System.Windows.Forms.TextBox txtIdIngreso;
-        private System.Windows.Forms.ComboBox cmbJuzgado;
+        private System.Windows.Forms.TextBox txtIdExpediente;
         private System.Windows.Forms.Label label107;
         private System.Windows.Forms.TextBox txtExpediente;
+        private System.Windows.Forms.TextBox txtFechaCumpleExpediente;
+        private System.Windows.Forms.TextBox txtJuzgadoExpediente;
+        private System.Windows.Forms.TextBox txtFechaExpediente;
     }
 }

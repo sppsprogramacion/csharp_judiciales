@@ -92,7 +92,7 @@
             this.dtpFechaCumple.Location = new System.Drawing.Point(10, 237);
             this.dtpFechaCumple.Name = "dtpFechaCumple";
             this.dtpFechaCumple.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaCumple.TabIndex = 346;
+            this.dtpFechaCumple.TabIndex = 9;
             // 
             // label9
             // 
@@ -121,7 +121,7 @@
             this.txtPenaMeses.Location = new System.Drawing.Point(128, 196);
             this.txtPenaMeses.Name = "txtPenaMeses";
             this.txtPenaMeses.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaMeses.TabIndex = 341;
+            this.txtPenaMeses.TabIndex = 7;
             // 
             // label7
             // 
@@ -140,7 +140,7 @@
             this.txtPenaDias.Location = new System.Drawing.Point(246, 196);
             this.txtPenaDias.Name = "txtPenaDias";
             this.txtPenaDias.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaDias.TabIndex = 342;
+            this.txtPenaDias.TabIndex = 8;
             // 
             // label8
             // 
@@ -159,7 +159,7 @@
             this.txtPenaAnios.Location = new System.Drawing.Point(9, 196);
             this.txtPenaAnios.Name = "txtPenaAnios";
             this.txtPenaAnios.Size = new System.Drawing.Size(100, 21);
-            this.txtPenaAnios.TabIndex = 340;
+            this.txtPenaAnios.TabIndex = 6;
             // 
             // chkEstaUnificada
             // 
@@ -170,7 +170,7 @@
             this.chkEstaUnificada.Location = new System.Drawing.Point(9, 151);
             this.chkEstaUnificada.Name = "chkEstaUnificada";
             this.chkEstaUnificada.Size = new System.Drawing.Size(176, 20);
-            this.chkEstaUnificada.TabIndex = 339;
+            this.chkEstaUnificada.TabIndex = 4;
             this.chkEstaUnificada.Text = "ESTA PENA UNIFICADA";
             this.chkEstaUnificada.UseVisualStyleBackColor = false;
             // 
@@ -181,7 +181,7 @@
             this.dtpFechaExpediente.Location = new System.Drawing.Point(247, 71);
             this.dtpFechaExpediente.Name = "dtpFechaExpediente";
             this.dtpFechaExpediente.Size = new System.Drawing.Size(119, 22);
-            this.dtpFechaExpediente.TabIndex = 337;
+            this.dtpFechaExpediente.TabIndex = 2;
             // 
             // label6
             // 
@@ -211,7 +211,7 @@
             this.txtObservaciones.Multiline = true;
             this.txtObservaciones.Name = "txtObservaciones";
             this.txtObservaciones.Size = new System.Drawing.Size(552, 48);
-            this.txtObservaciones.TabIndex = 335;
+            this.txtObservaciones.TabIndex = 10;
             // 
             // label36
             // 
@@ -232,7 +232,7 @@
             this.chkEsCausaPrincipal.Location = new System.Drawing.Point(245, 151);
             this.chkEsCausaPrincipal.Name = "chkEsCausaPrincipal";
             this.chkEsCausaPrincipal.Size = new System.Drawing.Size(204, 20);
-            this.chkEsCausaPrincipal.TabIndex = 317;
+            this.chkEsCausaPrincipal.TabIndex = 5;
             this.chkEsCausaPrincipal.Text = "ES EXPEDIENTE PRINCIPAL";
             this.chkEsCausaPrincipal.UseVisualStyleBackColor = false;
             // 
@@ -263,7 +263,7 @@
             this.cmbJuzgado.Location = new System.Drawing.Point(9, 115);
             this.cmbJuzgado.Name = "cmbJuzgado";
             this.cmbJuzgado.Size = new System.Drawing.Size(554, 23);
-            this.cmbJuzgado.TabIndex = 6;
+            this.cmbJuzgado.TabIndex = 3;
             // 
             // label29
             // 
@@ -311,7 +311,7 @@
             this.txtExpediente.Location = new System.Drawing.Point(9, 72);
             this.txtExpediente.Name = "txtExpediente";
             this.txtExpediente.Size = new System.Drawing.Size(221, 21);
-            this.txtExpediente.TabIndex = 2;
+            this.txtExpediente.TabIndex = 1;
             // 
             // FormExpedienteNuevo
             // 
